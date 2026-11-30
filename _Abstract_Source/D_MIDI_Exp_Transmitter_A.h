@@ -13,7 +13,8 @@ namespace MIDI
 
 	class Exp_Transmitter_A :
 		public AudioProcessorParameter::Listener,
-		public AsyncUpdater
+		public AsyncUpdater,
+		public Timer
 	{
 	protected: Exp_Param* param_ptr;
 	protected: MidiBuffer& outgoing_midi;
@@ -34,6 +35,7 @@ namespace MIDI
 	public: void parameterValueChanged(int param_index, float new_norm_val) override;
 	public: void parameterGestureChanged(int /*param_index*/, bool /*starting*/) override {}
 	public: void handleAsyncUpdate() override;
+	private: void timerCallback() override;
 	public: ~Exp_Transmitter_A();
 
 	//==============================================================================
