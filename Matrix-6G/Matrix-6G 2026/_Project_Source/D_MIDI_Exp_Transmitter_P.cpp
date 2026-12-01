@@ -16,10 +16,8 @@ Exp_Transmitter::Exp_Transmitter(const std::string& param_id, Exp_Param* exp_par
 {}
 
 bool Exp_Transmitter::should_transmit_p(const float new_norm_val) {
-	if (range_is_signed && new_norm_val < 0.5f) {
-		last_norm_val = new_norm_val;
+	if (range_is_signed && new_norm_val < 0.5f)
 		return false;
-	}
 	return true;
 }
 
@@ -29,6 +27,8 @@ void Exp_Transmitter::transmit_change() {
 		v -= 31;
 	if (range_is_s_7_bit)
 		v -= 63;
-	if (v > -1)
-		outgoing_midi.addEvent(Msg::quick_edit_param(quick_num, v), 0);
+	if (v > -1) {
+		auto msg{ Msg::quick_edit_param(quick_num, v) };
+		Timer::callAfterDelay(20, [this, msg] { outgoing_midi.addEvent(msg, 0); });
+	}
 }

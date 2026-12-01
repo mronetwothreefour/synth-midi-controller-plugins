@@ -10,3 +10,4 @@ Data_User_A::Data_User_A(Data_Hub* hub) :
 	scale_f{ hub->get_scale_f() },
 	u_m{ hub->get_undo_mngr() }
 {}
+
