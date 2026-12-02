@@ -12,20 +12,7 @@ Exp_Transmitter::Exp_Transmitter(const std::string& param_id, Exp_Param* exp_par
 	nrpn{ GET::nrpn_for(param_id) }
 {}
 
-bool Exp_Transmitter::should_transmit(const float new_norm_val) {
-	auto unsnapped_val = norm_range.convertFrom0to1(new_norm_val);
-	auto int_part = 0.0f;
-	auto fract_part = std::modf(unsnapped_val, &int_part);
-	if (fract_part > lower_threshold || fract_part < upper_threshold)	{
-		auto snapped_val = param_ptr->convertFrom0to1(new_norm_val);
-		last_norm_val = new_norm_val;
-		if (snapped_val != last_choice) {
-			last_choice = snapped_val;
-			return true;
-		}
-	}
-	return false;
-}
+bool Exp_Transmitter::should_transmit(const float /*new_norm_val*/) { return true; }
 
 void Exp_Transmitter::transmit_change() {
 	auto v = (uint8)roundToInt(last_choice);

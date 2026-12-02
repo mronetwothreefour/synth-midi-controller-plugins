@@ -15,7 +15,7 @@ Exp_Transmitter::Exp_Transmitter(const std::string& param_id, Exp_Param* exp_par
 	range_is_signed{ range_is_s_6_bit || range_is_s_7_bit }
 {}
 
-bool Exp_Transmitter::should_transmit_p(const float new_norm_val) {
+bool Exp_Transmitter::should_transmit(const float new_norm_val) {
 	if (range_is_signed && new_norm_val < 0.5f)
 		return false;
 	return true;
