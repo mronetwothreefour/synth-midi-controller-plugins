@@ -125,10 +125,10 @@ namespace MAP
 		{ ID::exp_seq_track_3_dest, 79 },
 		{ ID::exp_seq_track_4_dest, 80 },
 		//exposed flex knob
-		{ ID::exp_flex_knob_1, 104 },
-		{ ID::exp_flex_knob_2, 105 },
-		{ ID::exp_flex_knob_3, 106 },
-		{ ID::exp_flex_knob_4, 107 },
+		{ ID::exp_flex_knob_1, 105 },
+		{ ID::exp_flex_knob_2, 106 },
+		{ ID::exp_flex_knob_3, 107 },
+		{ ID::exp_flex_knob_4, 108 },
 		//exposed seq step
 		{ ID::exp_seq_track_1_step_1, 120 },
 		{ ID::exp_seq_track_1_step_2, 121 },
