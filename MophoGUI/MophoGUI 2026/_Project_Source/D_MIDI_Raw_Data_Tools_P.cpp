@@ -32,8 +32,8 @@ void Raw_Data_Tools::apply_raw_data_to_current_pgm(const uint8* pgm_data, Data_H
             auto ls_byte = GET::ls_byte_for(param_index);
             auto ms_bit_pack_byte = GET::ms_bit_pack_byte_for(param_index);
             auto ms_bit_mask = GET::ms_bit_mask_for(param_index);
-            auto new_val = pgm_data[ls_byte];
-            new_val += 128 * (pgm_data[ms_bit_pack_byte] & ms_bit_mask);
+            int new_val{ pgm_data[ls_byte] };
+            new_val += pgm_data[ms_bit_pack_byte] & ms_bit_mask ? 128 : 0;
             if (param_id == ID::exp_clock_tempo)
                 new_val -= clock_tempo_offset;
             auto param = state->getParameter(param_id);
