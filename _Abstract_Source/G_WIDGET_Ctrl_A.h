@@ -3,6 +3,8 @@
 #include "D_X_G_Data_User_P.h"
 #include "G_WIDGET_Tip_Updater_A.h"
 
+using Exp_Param = RangedAudioParameter;
+
 namespace WIDGET
 {
 
@@ -10,7 +12,7 @@ namespace WIDGET
 		public Data_User,
 		public Value::Listener
 	{
-	protected: RangedAudioParameter* param_ptr;
+	protected: Exp_Param* param_ptr;
 	protected: Value param_val;
 	protected: Value linked_param_val;
 	protected: Tip_Updater_A tip_update;
