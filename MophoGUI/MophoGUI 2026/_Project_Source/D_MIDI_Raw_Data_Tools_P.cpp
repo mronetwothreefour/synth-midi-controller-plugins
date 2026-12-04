@@ -51,8 +51,8 @@ const vector<uint8> Raw_Data_Tools::extract_raw_data_from_current_pgm(Data_Hub* 
     for (int param_index = 0; param_index < ID::exp_params.size(); ++param_index) {
         auto param_id = ID::exp_params[param_index];
         if (!String{ param_id }.contains("unassigned")) {
-            auto param = state->getParameterAsValue(param_id);
-            auto v = (uint8)(int)param.getValue();
+            auto param = state->getParameter(param_id);
+            auto v = roundToInt(param->convertFrom0to1(param->getValue()));
             if (param_id == ID::exp_clock_tempo)
                 v += clock_tempo_offset;
             auto ms_bit_pack_byte = GET::ms_bit_pack_byte_for(param_index);

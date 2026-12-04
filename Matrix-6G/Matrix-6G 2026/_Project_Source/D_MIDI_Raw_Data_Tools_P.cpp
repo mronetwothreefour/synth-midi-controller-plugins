@@ -104,16 +104,16 @@ void Raw_Data_Tools::add_exp_to_raw_pgm_data(Data_Hub* hub, std::vector<uint8>& 
         exp_data.push_back((uint8)0);
     auto state = hub->get_exposed_params_state();
     for (auto& param_id : ID::exp_params) {
-        auto param = state->getParameterAsValue(param_id);
-        auto v = (uint8)(int)param.getValue();
+        auto param = state->getParameter(param_id);
+        auto v = (uint8)roundToInt(param->convertFrom0to1(param->getValue()));
         auto ls_byte = GET::byte_index_for(param_id) * 2;
         auto ms_byte = ls_byte + 1;
         if (GET::range_is_s_6_bit_for(param_id))
             CONVERT::signed_val_from_app_to_device_format(false, v);
         if (GET::range_is_s_7_bit_for(param_id))
             CONVERT::signed_val_from_app_to_device_format(true, v);
-        exp_data[ls_byte] = uint8(v % 16);
-        exp_data[ms_byte] = uint8(v / 16);
+        exp_data[ls_byte] = v % (uint8)16;
+        exp_data[ms_byte] = v / (uint8)16;
         checksum += v;
     }
     for (auto byte : exp_data)
