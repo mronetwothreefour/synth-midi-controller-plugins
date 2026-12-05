@@ -37,7 +37,7 @@ void Raw_Data_Tools::apply_raw_data_to_current_pgm(const uint8* pgm_data, Data_H
             if (param_id == ID::exp_clock_tempo)
                 new_val -= clock_tempo_offset;
             auto param = state->getParameter(param_id);
-            param->setValueNotifyingHost(param->convertTo0to1(new_val));
+            param->setValueNotifyingHost(param->convertTo0to1((float)new_val));
         }
     }
     app_p.set_exp_tx_allowed(true);

@@ -4,6 +4,10 @@ namespace XYWH
 {
 
 	constexpr auto btn_h = 20;
+	constexpr auto btn_clear_h = 16;
+	constexpr auto btn_clear_w = 44;
+	constexpr auto btn_clear_x = 1213;
+	constexpr auto btn_clear_0_y = 161;
 	constexpr auto btn_main_global_x = 770;
 	constexpr auto btn_main_pgm_bank_x = 707;
 	constexpr auto btn_main_pull_x = 644;

@@ -3,6 +3,14 @@
 namespace SL
 {
 
+	constexpr auto btn_main_clear_trk_0_tip = u8R"(
+Sets all steps in sequencer 
+track 1 to 127 (‘rest’).)";
+
+	constexpr auto btn_main_clear_trk_tip = u8R"(
+Sets all steps in sequencer 
+track _ to 0 (C0).)";
+
 	constexpr auto btn_main_pull_tip = u8R"(
 Requests a program edit buffer dump
 from the Mopho hardware and applies it
