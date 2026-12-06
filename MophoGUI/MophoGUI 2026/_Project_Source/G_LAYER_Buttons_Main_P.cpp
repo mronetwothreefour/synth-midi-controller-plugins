@@ -23,7 +23,8 @@ Buttons_Main::Buttons_Main(Data_Hub* hub) :
 void Buttons_Main::resized() {
 	for (int i = 0; i < 4; ++i) {
 		auto y = btn_clear_0_y + i * seq_trk_block_spacing;
-		btn_clear_seq_trk[i].setBounds(btn_clear_x, y, btn_clear_w, btn_clear_h);
+		Rectangle r{ btn_clear_x, y, btn_clear_w, btn_clear_h };
+		btn_clear_seq_trk[i].setBounds(r * scale_f);
 	}
 	Buttons_Main_A::resized();
 }
