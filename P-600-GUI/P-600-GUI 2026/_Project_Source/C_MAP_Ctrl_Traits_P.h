@@ -7,6 +7,7 @@
 #include "C_ID_Main_P.h"
 #include "C_NAME_P.h"
 #include "C_SL_Tip_Exposed_P.h"
+#include "C_SL_Tip_Widget_P.h"
 #include "D_BUILD_Tip_For_P.h"
 
 using namespace BUILD;
@@ -19,6 +20,7 @@ namespace MAP
 {
 
 	static const unordered_map<string, tuple<string, int, string>> ctrl_traits{
+		{ ID::app_auto_push_enabled, { ctr_sli_sw_2, 1, Tip::from_SL(SL::sw_main_auto_push_tip) } },
 		{ ID::app_curr_pgm_num, { ctr_sli_led_num, 0, Tip::from_SL(SL::curr_pgm_num_tip) } },
 
 		//osc

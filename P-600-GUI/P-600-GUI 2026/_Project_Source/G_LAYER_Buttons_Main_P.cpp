@@ -1,11 +1,14 @@
 #include "G_LAYER_Buttons_Main_P.h"
 
+#include "C_ID_Main_P.h"
+#include "C_GET_P.h"
 #include "D_MIDI_Msg_P.h"
 
 using namespace LAYER;
 
 Buttons_Main::Buttons_Main(Data_Hub* hub) :
-	Buttons_Main_A{ hub }
+	Buttons_Main_A{ hub },
+	sw_auto_push{ ID::app_auto_push_enabled, app_p.get_param_as_value(ID::app_auto_push_enabled), hub }
 {
 	btn_pull.onClick = [this] {
 		auto pgm_num = (uint8)app_p.current_pgm_num();
@@ -19,9 +22,15 @@ Buttons_Main::Buttons_Main(Data_Hub* hub) :
 	btn_push.onClick = [this] {
 		//TODO: add program dump message to outgoing_midi
 	};
+
+	sw_auto_push.onValueChange = [this] { 
+		app_p.set_auto_push_enabled(sw_auto_push.getValue()); 
+	};
+	addAndMakeVisible(sw_auto_push);
 }
 
 void Buttons_Main::resized() {
+	sw_auto_push.setBounds(sw_auto_push.scaled_bounds());
 	Buttons_Main_A::resized();
 }
 

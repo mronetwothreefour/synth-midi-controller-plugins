@@ -12,6 +12,7 @@ namespace MAP
 {
 
 	static const std::unordered_map<std::string, StringArray> choices{
+		{ ID::app_auto_push_enabled, Choices_For::off_on() },
 		{ ID::app_curr_pgm_num, Choices_For::app_curr_pgm_num() },
 
 		//osc

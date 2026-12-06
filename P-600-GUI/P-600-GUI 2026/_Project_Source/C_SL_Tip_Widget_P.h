@@ -16,4 +16,13 @@ number control to the left. NOTE: This overwrites
 the data that is currently stored in the slot and
 cannot be undone. Shortcut key: CTRL+])";
 
+	constexpr auto sw_main_auto_push_tip = u8R"(
+The Prophet 600’s MIDI spec. defines no messages for
+changing individual parameters, the entire program has 
+to be pushed instead. Unfortunately, this interrupts any
+notes that are currently being played. This switch lets
+you decide whether to automatically push the program
+every time you change a parameter (on), or only when
+you click the PUSH button (off). Shortcut key: ALT+])";
+
 }

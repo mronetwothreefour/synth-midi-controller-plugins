@@ -2,9 +2,9 @@
 
 using namespace TREE;
 
-MIDI::Exp_Transmitter::Exp_Transmitter(const std::string& /*param_id*/, Value param_value,
+MIDI::Exp_Transmitter::Exp_Transmitter(const std::string& /*param_id*/, Exp_Param* exp_param_ptr,
 									   MidiBuffer& outgoing_midi, App_Params& app_p) :
-	Exp_Transmitter_A{ param_value, outgoing_midi, app_p }
+	Exp_Transmitter_A{ exp_param_ptr, outgoing_midi, app_p }
 {
 }
 

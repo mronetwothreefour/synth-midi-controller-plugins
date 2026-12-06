@@ -21,10 +21,8 @@ MidiBuffer Incoming_Msg_Handler::extract_and_handle_relevant_midi_from(const Mid
 	return rtn_buf;
 }
 
-void Incoming_Msg_Handler::handle_sysex_data(const uint8* /*data*/, const int /*size*/)
-{
+void Incoming_Msg_Handler::handle_sysex_data(const uint8* /*data*/, const int /*size*/) {
 }
 
-void Incoming_Msg_Handler::handle_pgm_data(const uint8* /*data*/, const int /*size*/)
-{
+void Incoming_Msg_Handler::handle_pgm_dump(const uint8* /*data*/, const int /*size*/) {
 }

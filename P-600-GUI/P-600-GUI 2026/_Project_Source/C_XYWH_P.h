@@ -42,6 +42,8 @@ namespace XYWH
 
 	constexpr auto sw_2_pole_h = 32;
 	constexpr auto sw_2_pole_w = 20;
+	constexpr auto sw_auto_push_x = 929;
+	constexpr auto sw_auto_push_y = 53;
 	constexpr auto sw_row_1_cy = 177;
 	constexpr auto sw_row_2_cy = 315;
 
