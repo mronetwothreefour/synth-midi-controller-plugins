@@ -30,3 +30,9 @@ void Editor::paint(Graphics& g) {
     g.drawImageAt(texture, 0, 0);
     DRAW::Paths_Main::backdrop(g);
 }
+
+bool Editor::keyPressed(const KeyPress& k) {
+    if (k.getTextCharacter() == ']' && k.getModifiers() == ModifierKeys::altModifier)
+        app_p.set_auto_push_enabled(!app_p.auto_push_enabled());
+    return false;
+}
