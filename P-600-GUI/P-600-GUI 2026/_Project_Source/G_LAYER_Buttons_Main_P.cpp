@@ -10,6 +10,7 @@ Buttons_Main::Buttons_Main(Data_Hub* hub) :
 	Buttons_Main_A{ hub },
 	sw_auto_push{ ID::app_auto_push_enabled, app_p.get_param_as_value(ID::app_auto_push_enabled), hub }
 {
+	btn_push.onClick = [this, hub] { outgoing_midi.addEvent(MIDI::Msg::dump_pgm(hub), 0); };
 	btn_pull.onClick = [this] {
 		auto pgm_num = (uint8)app_p.current_pgm_num();
 		outgoing_midi.addEvent(MIDI::Msg::dump_request_pgm(pgm_num), 0);
@@ -17,10 +18,6 @@ Buttons_Main::Buttons_Main(Data_Hub* hub) :
 			// TODO: get basic channel from global parameters
 			outgoing_midi.addEvent(MidiMessage::programChange(1, pgm_num), 0);
 		});
-	};
-
-	btn_push.onClick = [this] {
-		//TODO: add program dump message to outgoing_midi
 	};
 
 	sw_auto_push.onValueChange = [this] { 
