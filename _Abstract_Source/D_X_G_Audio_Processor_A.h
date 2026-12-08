@@ -2,6 +2,7 @@
 
 #include <JuceHeader.h>
 
+#include "D_MIDI_Exp_Transmitter_P.h"
 #include "D_MIDI_Incoming_Msg_Handler_P.h"
 #include "D_X_G_Data_Hub_P.h"
 
@@ -11,6 +12,7 @@ class Audio_Processor_A :
 protected: std::unique_ptr<Data_Hub> hub;
 protected: MIDI::Incoming_Msg_Handler midi_handler;
 protected: MidiBuffer& outgoing_midi;
+protected: MIDI::Exp_Transmitter exp_transmitter;
 
 //==============================================================================
 public: Audio_Processor_A();

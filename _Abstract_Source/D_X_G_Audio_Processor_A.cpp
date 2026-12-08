@@ -1,12 +1,14 @@
 #include "D_X_G_Audio_Processor_A.h"
 
+#include "C_ID_Main_P.h"
 #include "C_NAME_P.h"
 
 Audio_Processor_A::Audio_Processor_A() :
     AudioProcessor{ BusesProperties{} },
     hub{ new Data_Hub{ this } },
     midi_handler{ hub.get() },
-    outgoing_midi{ hub->get_outgoing_midi_buffer() }
+    outgoing_midi{ hub->get_outgoing_midi_buffer() },
+    exp_transmitter{ hub.get() }
 {}
 
 const String Audio_Processor_A::getName() const { return JucePlugin_Name; }
