@@ -13,8 +13,6 @@ Editor::Editor(Audio_Processor& processor, Data_Hub* hub) :
 {
     addAndMakeVisible(pgm_num);
     addAndMakeVisible(buttons);
-    app_p.set_pgm_tx_time(500);
-    auto delay = app_p.pgm_tx_time();
     resized();
 }
 
