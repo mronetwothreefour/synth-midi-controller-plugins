@@ -40,6 +40,10 @@
             file="../../_Abstract_Source/D_MIDI_Exp_Transmitter_A.h"/>
       <FILE id="YaNi1C" name="D_MIDI_Incoming_Msg_Handler_A.h" compile="0"
             resource="0" file="../../_Abstract_Source/D_MIDI_Incoming_Msg_Handler_A.h"/>
+      <FILE id="RZhUCf" name="D_MIDI_Raw_Data_Tools_A.cpp" compile="1" resource="0"
+            file="../../_Abstract_Source/D_MIDI_Raw_Data_Tools_A.cpp"/>
+      <FILE id="jBFdPl" name="D_MIDI_Raw_Data_Tools_A.h" compile="0" resource="0"
+            file="../../_Abstract_Source/D_MIDI_Raw_Data_Tools_A.h"/>
       <FILE id="y5iIqd" name="D_TREE_App_Params_A.cpp" compile="1" resource="0"
             file="../../_Abstract_Source/D_TREE_App_Params_A.cpp"/>
       <FILE id="hCkxyf" name="D_TREE_App_Params_A.h" compile="0" resource="0"
