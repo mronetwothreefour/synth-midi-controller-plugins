@@ -180,6 +180,7 @@
     <ClCompile Include="..\..\_Project_Source\D_MIDI_Raw_Data_Tools_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\D_TREE_App_Params_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\D_TREE_Aux_Voice_Params_P.cpp"/>
+    <ClCompile Include="..\..\_Project_Source\D_TREE_Seq_Params_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\D_X_G_Audio_Processor_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\D_X_G_Data_Hub_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\D_X_G_Data_User_P.cpp"/>
@@ -4137,6 +4138,7 @@
     <ClInclude Include="..\..\_Project_Source\C_ENUM_P.h"/>
     <ClInclude Include="..\..\_Project_Source\C_GET_P.h"/>
     <ClInclude Include="..\..\_Project_Source\C_ID_Main_P.h"/>
+    <ClInclude Include="..\..\_Project_Source\C_ID_Seq_P.h"/>
     <ClInclude Include="..\..\_Project_Source\C_MAP_Bit_Locations_P.h"/>
     <ClInclude Include="..\..\_Project_Source\C_MAP_Choices_P.h"/>
     <ClInclude Include="..\..\_Project_Source\C_MAP_Ctrl_Traits_P.h"/>
@@ -4167,6 +4169,7 @@
     <ClInclude Include="..\..\_Project_Source\D_MIDI_Raw_Data_Tools_P.h"/>
     <ClInclude Include="..\..\_Project_Source\D_TREE_App_Params_P.h"/>
     <ClInclude Include="..\..\_Project_Source\D_TREE_Aux_Voice_Params_P.h"/>
+    <ClInclude Include="..\..\_Project_Source\D_TREE_Seq_Params_P.h"/>
     <ClInclude Include="..\..\_Project_Source\D_X_G_Audio_Processor_P.h"/>
     <ClInclude Include="..\..\_Project_Source\D_X_G_Data_Hub_P.h"/>
     <ClInclude Include="..\..\_Project_Source\D_X_G_Data_User_P.h"/>

@@ -17,5 +17,7 @@ namespace NAME
 
 	constexpr auto state_avp_tree = "state_avp_tree";
 	constexpr auto state_avp_xml = "state_avp_xml";
+	constexpr auto state_seq_tree = "state_seq_tree";
+	constexpr auto state_seq_xml = "state_seq_xml";
 
 }

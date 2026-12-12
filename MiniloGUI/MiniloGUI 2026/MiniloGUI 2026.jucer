@@ -114,6 +114,7 @@
       <FILE id="tvKvGu" name="C_GET_P.cpp" compile="1" resource="0" file="_Project_Source/C_GET_P.cpp"/>
       <FILE id="VI35Pu" name="C_GET_P.h" compile="0" resource="0" file="_Project_Source/C_GET_P.h"/>
       <FILE id="Zy9s4V" name="C_ID_Main_P.h" compile="0" resource="0" file="_Project_Source/C_ID_Main_P.h"/>
+      <FILE id="LbKnW6" name="C_ID_Seq_P.h" compile="0" resource="0" file="_Project_Source/C_ID_Seq_P.h"/>
       <FILE id="L2BEIX" name="C_MAP_Bit_Locations_P.h" compile="0" resource="0"
             file="_Project_Source/C_MAP_Bit_Locations_P.h"/>
       <FILE id="EyDqf4" name="C_MAP_Choices_P.h" compile="0" resource="0"
@@ -188,6 +189,10 @@
             resource="0" file="_Project_Source/D_TREE_Aux_Voice_Params_P.cpp"/>
       <FILE id="YaofJJ" name="D_TREE_Aux_Voice_Params_P.h" compile="0" resource="0"
             file="_Project_Source/D_TREE_Aux_Voice_Params_P.h"/>
+      <FILE id="iL23W1" name="D_TREE_Seq_Params_P.cpp" compile="1" resource="0"
+            file="_Project_Source/D_TREE_Seq_Params_P.cpp"/>
+      <FILE id="r9QgvZ" name="D_TREE_Seq_Params_P.h" compile="0" resource="0"
+            file="_Project_Source/D_TREE_Seq_Params_P.h"/>
       <FILE id="WHBBIO" name="D_X_G_Audio_Processor_P.cpp" compile="1" resource="0"
             file="_Project_Source/D_X_G_Audio_Processor_P.cpp"/>
       <FILE id="uKRCqm" name="D_X_G_Audio_Processor_P.h" compile="0" resource="0"

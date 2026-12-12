@@ -7,5 +7,5 @@ MIDI::Exp_Transmitter::Exp_Transmitter(Data_Hub* hub) :
 {
 }
 
-void MIDI::Exp_Transmitter::transmit_change(const std::string& id, const float new_val) {
+void MIDI::Exp_Transmitter::transmit_change(const std::string& /*id*/, const float /*new_val*/) {
 }
