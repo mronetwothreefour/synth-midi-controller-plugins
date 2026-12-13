@@ -51,3 +51,33 @@ void Ctrl_Slider::linked_param_changed() {
 		update_for_voice_mode(avp.voice_mode());
 	Timer::callAfterDelay(10, [this] { update_tip_current_choice(); });
 }
+
+void WIDGET::Ctrl_Slider::mouseEnter(const MouseEvent& /*e*/) {
+	if (getComponentID().contains("_env_")) {
+		if (getComponentID().contains("_vca_"))
+			app_p.set_show_vca_envelope(true);
+		else
+			app_p.set_show_envelope(true);
+	}
+}
+
+void WIDGET::Ctrl_Slider::mouseExit(const MouseEvent& /*e*/) {
+	auto id = getComponentID();
+	if (id.contains("_env_") && !isMouseButtonDown()) {
+		if (getComponentID().contains("_vca_"))
+			app_p.set_show_vca_envelope(false);
+		else
+			app_p.set_show_envelope(false);
+	}
+}
+
+void WIDGET::Ctrl_Slider::mouseUp(const MouseEvent& /*e*/) {
+	if (getComponentID().contains("_env_") && !isMouseOver()) {
+		Timer::callAfterDelay(500, [this] { 
+			if (getComponentID().contains("_vca_"))
+				app_p.set_show_vca_envelope(false);
+			else
+				app_p.set_show_envelope(false);
+		});
+	}
+}

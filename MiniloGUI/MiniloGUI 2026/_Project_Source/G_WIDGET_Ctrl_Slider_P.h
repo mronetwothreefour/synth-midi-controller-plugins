@@ -13,6 +13,9 @@ namespace WIDGET
 
 	public: void update_tip_current_choice() override;
 	public: void linked_param_changed() override;
+	public: void mouseEnter(const MouseEvent& e) override;
+	public: void mouseExit(const MouseEvent& e) override;
+	public: void mouseUp(const MouseEvent& e) override;
 
 	//==============================================================================
 	private: JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(Ctrl_Slider)
