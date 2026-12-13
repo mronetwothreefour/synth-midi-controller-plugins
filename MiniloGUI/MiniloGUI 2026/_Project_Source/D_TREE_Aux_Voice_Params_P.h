@@ -47,9 +47,6 @@ namespace TREE
 	public: void set_microtune_scale(const int new_setting);
 	public: int microtune_scale_hardware_index(const int scale);
 
-	public: const String name();
-	public: void set_name(const String& new_setting);
-
 	public: const int transpose();
 	public: void set_transpose(const int new_setting);
 

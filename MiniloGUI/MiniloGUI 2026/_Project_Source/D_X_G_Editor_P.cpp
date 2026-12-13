@@ -12,10 +12,9 @@ Editor::Editor(Audio_Processor& processor, Data_Hub* hub) :
     envelopes{ hub },
     buttons{ hub }
 {
-    addAndMakeVisible(envelopes);
-    envelopes.toBehind(&ctrls_exp);
     addAndMakeVisible(ctrls_aux_voice);
     addAndMakeVisible(buttons);
+    addAndMakeVisible(envelopes);
     resized();
 }
 

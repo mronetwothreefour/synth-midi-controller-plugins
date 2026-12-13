@@ -8,6 +8,10 @@ Sets the degree to which the program’s maximum
 amplitude is modulated by keyboard velocity.
 Range: 0 (no modulation) to 127 (full modulation).)";
 
+	constexpr auto curr_pgm_name_tip = u8R"(
+Click to edit the name of the
+program (12 characters max.).)";
+
     constexpr auto fine_tune_tip = u8R"(
 Adjusts the program’s overall
 tuning in one-cent increments.

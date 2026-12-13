@@ -46,6 +46,12 @@ void Look_And_Feel_A::drawLabel(Graphics& g, Label& lbl) {
 			Justify::centred, 1, 1.0f);
 		return;
 	}
+	if (name == NAME::lbl_pgm_name) {
+		g.setFont(Font_For::label_pgm_name(scale_f));
+		g.drawFittedText(lbl.getText(), lbl.getLocalBounds().translated(0, 1),
+			Justify::centred, 1, 1.0f);
+		return;
+	}
 	draw_label_p(g, lbl, name);
 }
 

@@ -20,7 +20,6 @@ namespace ID
 	constexpr auto avp_lfo_sync_key_on = "avp_lfo_sync_key_on";
 	constexpr auto avp_lfo_sync_voice_on = "avp_lfo_sync_voice_on";
 	constexpr auto avp_microtune_scale = "avp_microtune_scale";
-	constexpr auto avp_name = "avp_name";
 	constexpr auto avp_porta_mode_on = "avp_porta_mode_on";
 	constexpr auto avp_porta_sync_bpm_on = "avp_porta_sync_bpm_on";
 	constexpr auto avp_porta_time = "avp_porta_time";
@@ -76,8 +75,7 @@ namespace ID
 	constexpr auto exp_vca_env_sustain = "exp_vca_env_sustain";
 	constexpr auto exp_voice_mode_depth = "exp_voice_mode_depth";
 
-	constexpr std::array<const char*, 19> aux_voice_params{
-		avp_name,
+	constexpr std::array<const char*, 18> aux_voice_params{
 		avp_voice_mode,
 		avp_keyboard_octave,
 		avp_flex_sli_target,

@@ -19,6 +19,7 @@ namespace NAME
 	constexpr auto lbl_cbx{ "lbl_cbx" };
 	constexpr auto lbl_brws{ "lbl_brws" };
 	constexpr auto lbl_knb{ "lbl_knb" };
+	constexpr auto lbl_pgm_name = "lbl_pgm_name";
 
 	constexpr auto state_app_tree{ "state_app_tree" };
 	constexpr auto state_app_xml{ "state_app_xml" };

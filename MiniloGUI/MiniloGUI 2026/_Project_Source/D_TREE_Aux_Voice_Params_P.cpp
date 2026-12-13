@@ -122,15 +122,6 @@ int Aux_Voice_Params::microtune_scale_hardware_index(const int scale) {
 	return scale < (int)Micro_Scale::user_scale_1 ? (int)scale : (int)scale + 105;
 }
 
-const String Aux_Voice_Params::name() {
-	return tree[ID::avp_name].toString();
-}
-
-void Aux_Voice_Params::set_name(const String& s) {
-	u_m->beginNewTransaction();
-	tree.setProperty(ID::avp_name, s, u_m);
-}
-
 const int Aux_Voice_Params::transpose() {
 	return (int)tree[ID::avp_transpose];
 }
