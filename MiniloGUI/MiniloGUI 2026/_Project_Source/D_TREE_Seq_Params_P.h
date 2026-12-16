@@ -16,11 +16,42 @@ namespace TREE
 	public: const int default_gate_time();
 	public: void set_default_gate_time(const int new_setting);
 
-	public: const int step_count();
-	public: void set_step_count(const int new_setting);
+	public: const int length();
+	public: void set_length(const int new_setting);
 
-	public: const int step_res();
-	public: void set_step_res(const int new_setting);
+	public: const bool mslot_on(const int mslot_num);
+	public: void set_mslot_on(const int mslot_num, const bool should_be_on);
+
+	public: const bool mslot_smoothed(const int mslot_num);
+	public: void set_mslot_smoothed(const int mslot_num, const bool should_be_smoothed);
+
+	public: const int mslot_target(const int mslot_num);
+	public: void set_mslot_target(const int mslot_num, const int new_setting);
+
+	public: const int resolution();
+	public: void set_resolution(const int new_setting);
+
+	public: const bool step_mslot_on(const int step_num, const int mslot_num);
+	public: void set_step_mslot_on(const int step_num, const int mslot_num, const bool should_be_on);
+
+	public: const int step_mslot_val(const int step_num, const int mslot_num, const int val_num);
+	public: void set_step_mslot_val(const int step_num, const int mslot_num, const int val_num,
+									const int new_setting);
+
+	public: const int step_note_gate(const int step_num, const int note_num);
+	public: void set_step_note_gate(const int step_num, const int note_num, const int new_setting);
+
+	public: const bool step_note_on(const int step_num, const int note_num);
+	public: void set_step_note_on(const int step_num, const int note_num, const bool should_be_on);
+
+	public: const int step_note_pitch(const int step_num, const int note_num);
+	public: void set_step_note_pitch(const int step_num, const int note_num, const int new_setting);
+
+	public: const int step_note_velo(const int step_num, const int note_num);
+	public: void set_step_note_velo(const int step_num, const int note_num, const int new_setting);
+
+	public: const bool step_on(const int step_num);
+	public: void set_step_on(const int step_num, const bool should_be_on);
 
 	public: const int swing();
 	public: void set_swing(const int new_setting);

@@ -482,8 +482,8 @@ namespace ID
 	constexpr auto seq_step_16_note_4_pitch = "seq_step_16_note_4_pitch";
 	constexpr auto seq_step_16_note_4_velo = "seq_step_16_note_4_velo";
 	constexpr auto seq_step_16_on = "seq_step_16_on";
-	constexpr auto seq_step_count = "seq_step_count";
-	constexpr auto seq_step_res = "seq_step_res";
+	constexpr auto seq_length = "seq_length";
+	constexpr auto seq_resolution = "seq_resolution";
 	constexpr auto seq_swing = "seq_swing";
 	constexpr auto seq_tempo = "seq_tempo";
 
@@ -491,8 +491,8 @@ namespace ID
 		// top left knobs (5)
 		seq_tempo,
 		seq_swing,
-		seq_step_count,
-		seq_step_res,
+		seq_length,
+		seq_resolution,
 		seq_default_gate_time,
 		// motion slot headers (12)
 		seq_mslot_1_on,
