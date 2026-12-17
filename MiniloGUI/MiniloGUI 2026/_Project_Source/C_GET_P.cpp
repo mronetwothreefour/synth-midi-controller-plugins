@@ -2,10 +2,39 @@
 
 #include "C_MAP_Bit_Locations_P.h"
 #include "C_MAP_Init_Sli_Traits_P.h"
+#include "D_BUILD_Bit_Locations_For_P.h"
+
+using namespace BUILD;
 
 const StringArray GET::bit_locations_for(const std::string& id) {
 	if (MAP::bit_locations.find(id) != MAP::bit_locations.end())
 		return MAP::bit_locations.at(id);
+	String s{ id };
+	if (s.startsWith("seq_mslot_"))
+		return bit_locations_for_seq_mslot_param(id);
+	if (s.startsWith("seq_step_"))
+		return bit_locations_for_seq_step_param(id);
+	return {};
+}
+
+const StringArray GET::bit_locations_for_seq_mslot_param(const String& id) {
+	auto m = id.fromFirstOccurrenceOf("mslot_", false, false).getIntValue();
+	if (id.contains("_on"))
+		return Bit_Locations_For::seq_mslot_on(m);
+	if (id.contains("_smoothed"))
+		return Bit_Locations_For::seq_mslot_smoothed(m);
+	if (id.contains("_target"))
+		return Bit_Locations_For::seq_mslot_target(m);
+	return {};
+}
+
+const StringArray GET::bit_locations_for_seq_step_param(const String& id) {
+	auto s = id.fromFirstOccurrenceOf("step_", false, false).getIntValue();
+	if (id.contains("mslot_")) {
+		auto m = id.fromFirstOccurrenceOf("mslot_", false, false).getIntValue();
+		if (id.contains("_on"))
+			return Bit_Locations_For::seq_step_mslot_on(s, m);
+	}
 	return {};
 }
 

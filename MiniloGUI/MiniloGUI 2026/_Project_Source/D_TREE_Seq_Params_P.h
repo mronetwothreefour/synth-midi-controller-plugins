@@ -13,8 +13,8 @@ namespace TREE
 	//==============================================================================
 	public: Seq_Params(UndoManager* u_m);
 
-	public: const int default_gate_time();
-	public: void set_default_gate_time(const int new_setting);
+	public: const int default_gate();
+	public: void set_default_gate(const int new_setting);
 
 	public: const int length();
 	public: void set_length(const int new_setting);

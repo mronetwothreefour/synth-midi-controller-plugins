@@ -1,6 +1,7 @@
 #pragma once
 
 #include "C_ID_Main_P.h"
+#include "C_ID_Seq_P.h"
 #include "D_BUILD_Bit_Locations_For_P.h"
 
 using namespace BUILD;
@@ -75,7 +76,17 @@ namespace MAP
 		{ ID::exp_delay_feedback, Bit_Locations_For::exp_delay_feedback() },
 		{ ID::exp_delay_routing, Bit_Locations_For::exp_delay_routing() },
 		//voice mode depth
-		{ ID::exp_voice_mode_depth, Bit_Locations_For::exp_voice_mode_depth() }
+		{ ID::exp_voice_mode_depth, Bit_Locations_For::exp_voice_mode_depth() },
+
+		{ ID::seq_default_gate, Bit_Locations_For::seq_default_gate() },
+		{ ID::seq_length, Bit_Locations_For::seq_length() },
+		{ ID::seq_mslot_1_on, Bit_Locations_For::seq_mslot_on(1) },
+		{ ID::seq_mslot_2_on, Bit_Locations_For::seq_mslot_on(2) },
+		{ ID::seq_mslot_3_on, Bit_Locations_For::seq_mslot_on(3) },
+		{ ID::seq_mslot_4_on, Bit_Locations_For::seq_mslot_on(4) },
+		{ ID::seq_resolution, Bit_Locations_For::seq_resolution() },
+		{ ID::seq_swing, Bit_Locations_For::seq_swing() },
+		{ ID::seq_tempo, Bit_Locations_For::seq_tempo() },
 	};
 
 }

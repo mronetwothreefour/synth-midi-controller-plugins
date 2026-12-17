@@ -5,7 +5,7 @@
 namespace ID
 {
 
-	constexpr auto seq_default_gate_time = "seq_default_gate_time";
+	constexpr auto seq_default_gate = "seq_default_gate";
 	constexpr auto seq_mslot_1_on = "seq_mslot_1_on";
 	constexpr auto seq_mslot_1_smoothed = "seq_mslot_1_smoothed";
 	constexpr auto seq_mslot_1_target = "seq_mslot_1_target";
@@ -493,7 +493,7 @@ namespace ID
 		seq_swing,
 		seq_length,
 		seq_resolution,
-		seq_default_gate_time,
+		seq_default_gate,
 		// motion slot headers (12)
 		seq_mslot_1_on,
 		seq_mslot_1_target,

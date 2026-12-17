@@ -11,13 +11,13 @@ Seq_Params::Seq_Params(UndoManager* u_m) :
 {
 }
 
-const int Seq_Params::default_gate_time() {
-	return (int)tree[ID::seq_default_gate_time];
+const int Seq_Params::default_gate() {
+	return (int)tree[ID::seq_default_gate];
 }
 
-void Seq_Params::set_default_gate_time(const int g) {
+void Seq_Params::set_default_gate(const int g) {
 	u_m->beginNewTransaction();
-	tree.setProperty(ID::seq_default_gate_time, std::clamp(g, 0, 72), u_m);
+	tree.setProperty(ID::seq_default_gate, std::clamp(g, 0, 72), u_m);
 }
 
 const int Seq_Params::length() {

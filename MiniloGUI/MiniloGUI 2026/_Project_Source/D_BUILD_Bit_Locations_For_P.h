@@ -44,16 +44,26 @@ namespace BUILD
 	public: static const StringArray exp_lpf_reso();
 	public: static const StringArray exp_lpf_type();
 	public: static const StringArray exp_lpf_velo_amt();
+	public: static const StringArray exp_mix(const int osc);
 	public: static const StringArray exp_osc_2_pitch_eg_int();
 	public: static const StringArray exp_osc_2_ring_mod();
 	public: static const StringArray exp_osc_2_sync();
 	public: static const StringArray exp_osc_2_x_mod_depth();
-	public: static const StringArray exp_mix(const int osc);
 	public: static const StringArray exp_osc_octave(const int osc);
 	public: static const StringArray exp_osc_pitch_fine(const int osc);
 	public: static const StringArray exp_osc_shape(const int osc);
 	public: static const StringArray exp_osc_wave(const int osc);
 	public: static const StringArray exp_voice_mode_depth();
+
+	public: static const StringArray seq_default_gate();
+	public: static const StringArray seq_length();
+	public: static const StringArray seq_mslot_on(const int mslot_num);
+	public: static const StringArray seq_mslot_smoothed(const int mslot_num);
+	public: static const StringArray seq_mslot_target(const int mslot_num);
+	public: static const StringArray seq_step_mslot_on(const int step_num, const int mslot_num);
+	public: static const StringArray seq_resolution();
+	public: static const StringArray seq_swing();
+	public: static const StringArray seq_tempo();
 	};
 
 }

@@ -379,18 +379,21 @@ const StringArray BUILD::Bit_Locations_For::exp_lpf_velo_amt() {
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_mix(const int o) {
-    return {
-        o == 1 ? "byte_61__bit_4" : o == 2 ? "byte_61__bit_6" : "byte_62__bit_2",
-        o == 1 ? "byte_61__bit_5" : o == 2 ? "byte_55__bit_5" : "byte_62__bit_3",
-        o == 1 ? "byte_29__bit_0" : o == 2 ? "byte_30__bit_0" : "byte_32__bit_0",
-        o == 1 ? "byte_29__bit_1" : o == 2 ? "byte_30__bit_1" : "byte_32__bit_1",
-        o == 1 ? "byte_29__bit_2" : o == 2 ? "byte_30__bit_2" : "byte_32__bit_2",
-        o == 1 ? "byte_29__bit_3" : o == 2 ? "byte_30__bit_3" : "byte_32__bit_3",
-        o == 1 ? "byte_29__bit_4" : o == 2 ? "byte_30__bit_4" : "byte_32__bit_4",
-        o == 1 ? "byte_29__bit_5" : o == 2 ? "byte_30__bit_5" : "byte_32__bit_5",
-        o == 1 ? "byte_29__bit_6" : o == 2 ? "byte_30__bit_6" : "byte_32__bit_6",
-        o == 1 ? "byte_23__bit_5" : o == 2 ? "byte_23__bit_6" : "byte_31__bit_0"
-    };
+    if (o > 0 && o < 4) {
+        return {
+            o == 1 ? "byte_61__bit_4" : o == 2 ? "byte_61__bit_6" : "byte_62__bit_2",
+            o == 1 ? "byte_61__bit_5" : o == 2 ? "byte_55__bit_5" : "byte_62__bit_3",
+            o == 1 ? "byte_29__bit_0" : o == 2 ? "byte_30__bit_0" : "byte_32__bit_0",
+            o == 1 ? "byte_29__bit_1" : o == 2 ? "byte_30__bit_1" : "byte_32__bit_1",
+            o == 1 ? "byte_29__bit_2" : o == 2 ? "byte_30__bit_2" : "byte_32__bit_2",
+            o == 1 ? "byte_29__bit_3" : o == 2 ? "byte_30__bit_3" : "byte_32__bit_3",
+            o == 1 ? "byte_29__bit_4" : o == 2 ? "byte_30__bit_4" : "byte_32__bit_4",
+            o == 1 ? "byte_29__bit_5" : o == 2 ? "byte_30__bit_5" : "byte_32__bit_5",
+            o == 1 ? "byte_29__bit_6" : o == 2 ? "byte_30__bit_6" : "byte_32__bit_6",
+            o == 1 ? "byte_23__bit_5" : o == 2 ? "byte_23__bit_6" : "byte_31__bit_0"
+        };
+    }
+    return {};
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_osc_2_pitch_eg_int() {
@@ -432,47 +435,59 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_2_x_mod_depth() {
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_osc_octave(const int o) {
-    return {
-        o == 1 ? "byte_59__bit_4" : "byte_60__bit_4",
-        o == 1 ? "byte_59__bit_5" : "byte_60__bit_5"
-    };
+    if (o > 0 && o < 3) {
+        return {
+            o == 1 ? "byte_59__bit_4" : "byte_60__bit_4",
+            o == 1 ? "byte_59__bit_5" : "byte_60__bit_5"
+        };
+    }
+    return {};
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_osc_pitch_fine(const int o) {
-    return {
-        o == 1 ? "byte_59__bit_0" : "byte_60__bit_0",
-        o == 1 ? "byte_59__bit_1" : "byte_60__bit_1",
-        o == 1 ? "byte_22__bit_0" : "byte_25__bit_0",
-        o == 1 ? "byte_22__bit_1" : "byte_25__bit_1",
-        o == 1 ? "byte_22__bit_2" : "byte_25__bit_2",
-        o == 1 ? "byte_22__bit_3" : "byte_25__bit_3",
-        o == 1 ? "byte_22__bit_4" : "byte_25__bit_4",
-        o == 1 ? "byte_22__bit_5" : "byte_25__bit_5",
-        o == 1 ? "byte_22__bit_6" : "byte_25__bit_6",
-        o == 1 ? "byte_15__bit_6" : "byte_23__bit_1"
-    };
+    if (o > 0 && o < 3) {
+        return {
+            o == 1 ? "byte_59__bit_0" : "byte_60__bit_0",
+            o == 1 ? "byte_59__bit_1" : "byte_60__bit_1",
+            o == 1 ? "byte_22__bit_0" : "byte_25__bit_0",
+            o == 1 ? "byte_22__bit_1" : "byte_25__bit_1",
+            o == 1 ? "byte_22__bit_2" : "byte_25__bit_2",
+            o == 1 ? "byte_22__bit_3" : "byte_25__bit_3",
+            o == 1 ? "byte_22__bit_4" : "byte_25__bit_4",
+            o == 1 ? "byte_22__bit_5" : "byte_25__bit_5",
+            o == 1 ? "byte_22__bit_6" : "byte_25__bit_6",
+            o == 1 ? "byte_15__bit_6" : "byte_23__bit_1"
+        };
+    }
+    return {};
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_osc_shape(const int o) {
-    return {
-        o == 1 ? "byte_59__bit_2" : "byte_60__bit_2",
-        o == 1 ? "byte_59__bit_3" : "byte_60__bit_3",
-        o == 1 ? "byte_24__bit_0" : "byte_26__bit_0",
-        o == 1 ? "byte_24__bit_1" : "byte_26__bit_1",
-        o == 1 ? "byte_24__bit_2" : "byte_26__bit_2",
-        o == 1 ? "byte_24__bit_3" : "byte_26__bit_3",
-        o == 1 ? "byte_24__bit_4" : "byte_26__bit_4",
-        o == 1 ? "byte_24__bit_5" : "byte_26__bit_5",
-        o == 1 ? "byte_24__bit_6" : "byte_26__bit_6",
-        o == 1 ? "byte_23__bit_0" : "byte_23__bit_2"
-    };
+    if (o > 0 && o < 3) {
+        return {
+            o == 1 ? "byte_59__bit_2" : "byte_60__bit_2",
+            o == 1 ? "byte_59__bit_3" : "byte_60__bit_3",
+            o == 1 ? "byte_24__bit_0" : "byte_26__bit_0",
+            o == 1 ? "byte_24__bit_1" : "byte_26__bit_1",
+            o == 1 ? "byte_24__bit_2" : "byte_26__bit_2",
+            o == 1 ? "byte_24__bit_3" : "byte_26__bit_3",
+            o == 1 ? "byte_24__bit_4" : "byte_26__bit_4",
+            o == 1 ? "byte_24__bit_5" : "byte_26__bit_5",
+            o == 1 ? "byte_24__bit_6" : "byte_26__bit_6",
+            o == 1 ? "byte_23__bit_0" : "byte_23__bit_2"
+        };
+    }
+    return {};
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_osc_wave(const int o) {
-    return {
-        o == 1 ? "byte_59__bit_6" : "byte_60__bit_6",
-        o == 1 ? "byte_55__bit_3" : "byte_55__bit_4"
-    };
+    if (o > 0 && o < 3) {
+        return {
+            o == 1 ? "byte_59__bit_6" : "byte_60__bit_6",
+            o == 1 ? "byte_55__bit_3" : "byte_55__bit_4"
+        };
+    }
+    return {};
 }
 
 const StringArray BUILD::Bit_Locations_For::exp_voice_mode_depth() {
@@ -487,5 +502,121 @@ const StringArray BUILD::Bit_Locations_For::exp_voice_mode_depth() {
         "byte_80__bit_5",
         "byte_80__bit_6",
         "byte_79__bit_0"
+    };
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_default_gate() {
+    return {
+        "byte_120__bit_0",
+        "byte_120__bit_1",
+        "byte_120__bit_2",
+        "byte_120__bit_3",
+        "byte_120__bit_4",
+        "byte_120__bit_5",
+        "byte_120__bit_6",
+    };
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_length() {
+    return {
+        "byte_117__bit_0",
+        "byte_117__bit_1",
+        "byte_117__bit_2",
+        "byte_117__bit_3",
+        "byte_117__bit_4",
+    };
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_mslot_on(const int m) {
+    if (m > 0 && m < 5)
+        return { "byte_" + String{ 126 + m * 2 } + "__bit_0" };
+    return {};
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_mslot_smoothed(const int m) {
+    if (m > 0 && m < 5)
+        return { "byte_" + String{ 126 + m * 2 } + "__bit_1" };
+    return {};
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_mslot_target(const int m) {
+    if (m > 0 && m < 5) {
+        String s{ m == 1 ? "129" : m == 2 ? "131" : m == 3 ? "133" : "136" };
+        return {
+            "byte_" + s + "__bit_0"
+            "byte_" + s + "__bit_1"
+            "byte_" + s + "__bit_2"
+            "byte_" + s + "__bit_3"
+            "byte_" + s + "__bit_4"
+            "byte_" + s + "__bit_5"
+            "byte_" + s + "__bit_6"
+        };
+    }
+    return {};
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_step_mslot_on(const int s, const int m) {
+    if (s > 0 && s < 17 && m > 0 && m < 5) {
+        String l{ "byte_*__bit_#" };
+        if (s % 8 == 0) {
+            l = l.replace("*", m < 4 ? "135" : "143");
+            switch (m) {
+            case 1: return { l.replace("#", s == 8 ? "1" : "2") };
+            case 2: return { l.replace("#", s == 8 ? "3" : "4") };
+            case 3: return { l.replace("#", s == 8 ? "5" : "6") };
+            case 4: return { l.replace("#", s == 8 ? "0" : "1") };
+            default: return {};
+            }
+        }
+        else {
+            switch (m) {
+            case 1: l = l.replace("*", s < 8 ? "137" : "138"); break;
+            case 2: l = l.replace("*", s < 8 ? "139" : "140"); break;
+            case 3: l = l.replace("*", s < 8 ? "141" : "142"); break;
+            case 4: l = l.replace("*", s < 8 ? "144" : "145"); break;
+            default: return {};
+            }
+            return { l.replace("#", String{ (s % 8) - 1 }) };
+        }
+    }
+    return {};
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_resolution() {
+    return {
+        "byte_121__bit_0",
+        "byte_121__bit_1",
+        "byte_121__bit_2",
+        "byte_121__bit_3",
+    };
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_swing() {
+    return {
+        "byte_118__bit_0",
+        "byte_118__bit_1",
+        "byte_118__bit_2",
+        "byte_118__bit_3",
+        "byte_118__bit_4",
+        "byte_118__bit_5",
+        "byte_118__bit_6",
+        "byte_111__bit_6"
+    };
+}
+
+const StringArray BUILD::Bit_Locations_For::seq_tempo() {
+    return {
+        "byte_114__bit_0",
+        "byte_114__bit_1",
+        "byte_114__bit_2",
+        "byte_114__bit_3",
+        "byte_114__bit_4",
+        "byte_114__bit_5",
+        "byte_114__bit_6",
+        "byte_111__bit_2"
+        "byte_115__bit_0"
+        "byte_115__bit_1"
+        "byte_115__bit_2"
+        "byte_115__bit_3"
     };
 }
