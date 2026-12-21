@@ -62,6 +62,10 @@ namespace BUILD
 	public: static const StringArray seq_mslot_target(const int mslot_num);
 	public: static const StringArray seq_resolution();
 	public: static const StringArray seq_step_mslot_on(const int step_num, const int mslot_num);
+	public: static const StringArray seq_step_mslot_val(const int step_num, const int mslot_num,
+														const bool val_1);
+	public: static const StringArray seq_step_note_gate(const int step_num, const int note_num);
+	public: static const StringArray seq_step_note_on(const int step_num, const int note_num);
 	public: static const StringArray seq_step_note_pitch(const int step_num, const int note_num);
 	public: static const StringArray seq_step_note_velo(const int step_num, const int note_num);
 	public: static const StringArray seq_step_on(const int step_num);

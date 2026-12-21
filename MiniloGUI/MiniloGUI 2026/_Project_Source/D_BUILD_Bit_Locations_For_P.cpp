@@ -1,20 +1,22 @@
 #include "D_BUILD_Bit_Locations_For_P.h"
 
-const StringArray BUILD::Bit_Locations_For::avp_amp_mod_by_velo_amt() {
+using namespace BUILD;
+
+const StringArray Bit_Locations_For::avp_amp_mod_by_velo_amt() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_37__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_fine_tune() {
+const StringArray Bit_Locations_For::avp_fine_tune() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_88__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_flex_sli_bend_limit(const bool pos) {
+const StringArray Bit_Locations_For::avp_flex_sli_bend_limit(const bool pos) {
     return {
         pos ? "byte_75__bit_0" : "byte_75__bit_4",
         pos ? "byte_75__bit_1" : "byte_75__bit_5",
@@ -23,7 +25,7 @@ const StringArray BUILD::Bit_Locations_For::avp_flex_sli_bend_limit(const bool p
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_flex_sli_range() {
+const StringArray Bit_Locations_For::avp_flex_sli_range() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_86__bit_" + (String)i);
@@ -31,21 +33,21 @@ const StringArray BUILD::Bit_Locations_For::avp_flex_sli_range() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_flex_sli_target() {
+const StringArray Bit_Locations_For::avp_flex_sli_target() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_82__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_keyboard_octave() {
+const StringArray Bit_Locations_For::avp_keyboard_octave() {
     StringArray a{};
     for (int i = 0; i < 3; ++i)
         a.add("byte_83__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_delay_feedback() {
+const StringArray Bit_Locations_For::exp_delay_feedback() {
     StringArray a{};
     a.add("byte_70__bit_6");
     a.add("byte_63__bit_6");
@@ -55,26 +57,26 @@ const StringArray BUILD::Bit_Locations_For::exp_delay_feedback() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_level() {
+const StringArray Bit_Locations_For::avp_level() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_81__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_lfo_sync_bpm_on() {
+const StringArray Bit_Locations_For::avp_lfo_sync_bpm_on() {
     return { "byte_78__bit_1" };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_lfo_sync_key_on() {
+const StringArray Bit_Locations_For::avp_lfo_sync_key_on() {
     return { "byte_78__bit_0" };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_lfo_sync_voice_on() {
+const StringArray Bit_Locations_For::avp_lfo_sync_voice_on() {
     return { "byte_78__bit_2" };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_microtune_scale() {
+const StringArray Bit_Locations_For::avp_microtune_scale() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_89__bit_" + (String)i);
@@ -82,15 +84,15 @@ const StringArray BUILD::Bit_Locations_For::avp_microtune_scale() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_porta_mode_on() {
+const StringArray Bit_Locations_For::avp_porta_mode_on() {
     return { "byte_78__bit_3" };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_porta_sync_bpm_on() {
+const StringArray Bit_Locations_For::avp_porta_sync_bpm_on() {
     return { "byte_78__bit_4" };
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_porta_time() {
+const StringArray Bit_Locations_For::avp_porta_time() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_69__bit_" + (String)i);
@@ -98,28 +100,28 @@ const StringArray BUILD::Bit_Locations_For::avp_porta_time() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_scale_key() {
+const StringArray Bit_Locations_For::avp_scale_key() {
     StringArray a{};
     for (int i = 0; i < 5; ++i)
         a.add("byte_90__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_transpose() {
+const StringArray Bit_Locations_For::avp_transpose() {
     StringArray a{};
     for (int i = 0; i < 5; ++i)
         a.add("byte_92__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::avp_voice_mode() {
+const StringArray Bit_Locations_For::avp_voice_mode() {
     StringArray a{};
     for (int i = 0; i < 3; ++i)
         a.add("byte_73__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_delay_hpf_freq() {
+const StringArray Bit_Locations_For::exp_delay_hpf_freq() {
     StringArray a{};
     a.add("byte_70__bit_2");
     a.add("byte_70__bit_3");
@@ -129,14 +131,14 @@ const StringArray BUILD::Bit_Locations_For::exp_delay_hpf_freq() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_delay_routing() {
+const StringArray Bit_Locations_For::exp_delay_routing() {
     return {
         "byte_68__bit_6",
         "byte_63__bit_4"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_delay_time() {
+const StringArray Bit_Locations_For::exp_delay_time() {
     StringArray a{};
     a.add("byte_70__bit_4");
     a.add("byte_70__bit_5");
@@ -146,7 +148,7 @@ const StringArray BUILD::Bit_Locations_For::exp_delay_time() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_env_attack(const bool vca) {
+const StringArray Bit_Locations_For::exp_env_attack(const bool vca) {
     StringArray a{};
     a.add(vca ? "byte_65__bit_0" : "byte_66__bit_0");
     a.add(vca ? "byte_65__bit_1" : "byte_66__bit_1");
@@ -156,7 +158,7 @@ const StringArray BUILD::Bit_Locations_For::exp_env_attack(const bool vca) {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_env_decay(const bool vca) {
+const StringArray Bit_Locations_For::exp_env_decay(const bool vca) {
     StringArray a{};
     a.add(vca ? "byte_65__bit_2" : "byte_66__bit_2");
     a.add(vca ? "byte_65__bit_3" : "byte_66__bit_3");
@@ -166,7 +168,7 @@ const StringArray BUILD::Bit_Locations_For::exp_env_decay(const bool vca) {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_env_release(const bool vca) {
+const StringArray Bit_Locations_For::exp_env_release(const bool vca) {
     StringArray a{};
     a.add(vca ? "byte_65__bit_6" : "byte_66__bit_6");
     a.add(vca ? "byte_63__bit_1" : "byte_63__bit_2");
@@ -176,7 +178,7 @@ const StringArray BUILD::Bit_Locations_For::exp_env_release(const bool vca) {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_env_sustain(const bool vca) {
+const StringArray Bit_Locations_For::exp_env_sustain(const bool vca) {
     StringArray a{};
     a.add(vca ? "byte_65__bit_4" : "byte_66__bit_4");
     a.add(vca ? "byte_65__bit_5" : "byte_66__bit_5");
@@ -186,14 +188,14 @@ const StringArray BUILD::Bit_Locations_For::exp_env_sustain(const bool vca) {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lfo_eg_mod() {
+const StringArray Bit_Locations_For::exp_lfo_eg_mod() {
     return {
         "byte_67__bit_6",
         "byte_63__bit_3"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lfo_int() {
+const StringArray Bit_Locations_For::exp_lfo_int() {
     StringArray a{};
     a.add("byte_67__bit_2");
     a.add("byte_67__bit_3");
@@ -203,7 +205,7 @@ const StringArray BUILD::Bit_Locations_For::exp_lfo_int() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lfo_rate() {
+const StringArray Bit_Locations_For::exp_lfo_rate() {
     StringArray a{};
     a.add("byte_67__bit_0");
     a.add("byte_67__bit_1");
@@ -213,21 +215,21 @@ const StringArray BUILD::Bit_Locations_For::exp_lfo_rate() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lfo_target() {
+const StringArray Bit_Locations_For::exp_lfo_target() {
     return {
         "byte_67__bit_4",
         "byte_67__bit_5"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lfo_wave() {
+const StringArray Bit_Locations_For::exp_lfo_wave() {
     return {
         "byte_68__bit_0",
         "byte_68__bit_1"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_eg_int() {
+const StringArray Bit_Locations_For::exp_lpf_eg_int() {
     StringArray a{};
     a.add("byte_64__bit_0");
     a.add("byte_64__bit_1");
@@ -237,7 +239,7 @@ const StringArray BUILD::Bit_Locations_For::exp_lpf_eg_int() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_freq() {
+const StringArray Bit_Locations_For::exp_lpf_freq() {
     StringArray a{};
     a.add("byte_62__bit_4");
     a.add("byte_62__bit_5");
@@ -247,14 +249,14 @@ const StringArray BUILD::Bit_Locations_For::exp_lpf_freq() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_key_track() {
+const StringArray Bit_Locations_For::exp_lpf_key_track() {
     return {
         "byte_64__bit_4",
         "byte_64__bit_5"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_reso() {
+const StringArray Bit_Locations_For::exp_lpf_reso() {
     StringArray a{};
     a.add("byte_62__bit_6");
     a.add("byte_55__bit_6");
@@ -264,18 +266,18 @@ const StringArray BUILD::Bit_Locations_For::exp_lpf_reso() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_type() {
+const StringArray Bit_Locations_For::exp_lpf_type() {
     return { "byte_64__bit_6" };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_lpf_velo_amt() {
+const StringArray Bit_Locations_For::exp_lpf_velo_amt() {
     return {
         "byte_64__bit_2",
         "byte_64__bit_3"
     };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_mix(const int o) {
+const StringArray Bit_Locations_For::exp_mix(const int o) {
     if (o > 0 && o < 4) {
         StringArray a{};
         a.add(o == 1 ? "byte_61__bit_4" : o == 2 ? "byte_61__bit_6" : "byte_62__bit_2");
@@ -288,7 +290,7 @@ const StringArray BUILD::Bit_Locations_For::exp_mix(const int o) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_2_pitch_eg_int() {
+const StringArray Bit_Locations_For::exp_osc_2_pitch_eg_int() {
     StringArray a{};
     a.add("byte_61__bit_2");
     a.add("byte_61__bit_3");
@@ -298,15 +300,15 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_2_pitch_eg_int() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_2_ring_mod() {
+const StringArray Bit_Locations_For::exp_osc_2_ring_mod() {
     return { "byte_62__bit_1" };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_2_sync() {
+const StringArray Bit_Locations_For::exp_osc_2_sync() {
     return { "byte_62__bit_0" };
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_2_x_mod_depth() {
+const StringArray Bit_Locations_For::exp_osc_2_x_mod_depth() {
     StringArray a{};
     a.add("byte_61__bit_0");
     a.add("byte_61__bit_1");
@@ -316,7 +318,7 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_2_x_mod_depth() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_octave(const int o) {
+const StringArray Bit_Locations_For::exp_osc_octave(const int o) {
     if (o > 0 && o < 3) {
         return {
             o == 1 ? "byte_59__bit_4" : "byte_60__bit_4",
@@ -326,7 +328,7 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_octave(const int o) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_pitch_fine(const int o) {
+const StringArray Bit_Locations_For::exp_osc_pitch_fine(const int o) {
     if (o > 0 && o < 3) {
         StringArray a{};
         a.add(o == 1 ? "byte_59__bit_0" : "byte_60__bit_0");
@@ -339,7 +341,7 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_pitch_fine(const int o) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_shape(const int o) {
+const StringArray Bit_Locations_For::exp_osc_shape(const int o) {
     if (o > 0 && o < 3) {
         StringArray a{};
         a.add(o == 1 ? "byte_59__bit_2" : "byte_60__bit_2");
@@ -352,7 +354,7 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_shape(const int o) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_osc_wave(const int o) {
+const StringArray Bit_Locations_For::exp_osc_wave(const int o) {
     if (o > 0 && o < 3) {
         return {
             o == 1 ? "byte_59__bit_6" : "byte_60__bit_6",
@@ -362,7 +364,7 @@ const StringArray BUILD::Bit_Locations_For::exp_osc_wave(const int o) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::exp_voice_mode_depth() {
+const StringArray Bit_Locations_For::exp_voice_mode_depth() {
     StringArray a{};
     a.add("byte_73__bit_4");
     a.add("byte_73__bit_5");
@@ -372,33 +374,33 @@ const StringArray BUILD::Bit_Locations_For::exp_voice_mode_depth() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_default_gate() {
+const StringArray Bit_Locations_For::seq_default_gate() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_120__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_length() {
+const StringArray Bit_Locations_For::seq_length() {
     StringArray a{};
     for (int i = 0; i < 5; ++i)
         a.add("byte_117__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_mslot_on(const int m) {
+const StringArray Bit_Locations_For::seq_mslot_on(const int m) {
     if (m > 0 && m < 5)
         return { "byte_" + String{ 126 + m * 2 } + "__bit_0" };
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_mslot_smoothed(const int m) {
+const StringArray Bit_Locations_For::seq_mslot_smoothed(const int m) {
     if (m > 0 && m < 5)
         return { "byte_" + String{ 126 + m * 2 } + "__bit_1" };
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_mslot_target(const int m) {
+const StringArray Bit_Locations_For::seq_mslot_target(const int m) {
     if (m > 0 && m < 5) {
         String s{ m == 1 ? "129" : m == 2 ? "131" : m == 3 ? "133" : "136" };
         auto b = "byte_" + s + "__bit_";
@@ -410,14 +412,14 @@ const StringArray BUILD::Bit_Locations_For::seq_mslot_target(const int m) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_resolution() {
+const StringArray Bit_Locations_For::seq_resolution() {
     StringArray a{};
     for (int i = 0; i < 4; ++i)
         a.add("byte_121__bit_" + (String)i);
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_step_mslot_on(const int s, const int m) {
+const StringArray Bit_Locations_For::seq_step_mslot_on(const int s, const int m) {
     if (s > 0 && s < 17 && m > 0 && m < 5) {
         String l{ "byte_*__bit_#" };
         if (s % 8 == 0) {
@@ -444,7 +446,176 @@ const StringArray BUILD::Bit_Locations_For::seq_step_mslot_on(const int s, const
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_step_note_pitch(const int s, const int n) {
+const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m, const bool v_1) {
+    if (s > 0 && s < 17 && m > 0 && m < 5) {
+        int ls_byte = 0;
+        int ms_byte = 0;
+        int ms_bit = 0;
+        switch (s) {
+        case 1: 
+            if (m == 4 && !v_1) {
+                ls_byte = 168;
+                ms_byte = 167;
+            }
+            else {
+                ls_byte = (v_1 ? 158 : 159) + (m * 2);
+                ms_byte = 159;
+                ms_bit = ((m - 1) * 2) + (v_1 ? 0 : 1);
+            }
+            break;
+        case 2:
+            if (m == 1 && v_1) {
+                ls_byte = 182;
+                ms_byte = 175;
+                ms_bit = 6;
+            }
+            else {
+                ls_byte = (v_1 ? 183 : 182) + (m * 2);
+                ms_byte = 183;
+                ms_bit = ((m - 1) * 2) - (v_1 ? 1 : 0);
+            }
+            break;
+        case 3:
+            if (m == 1) {
+                ls_byte = v_1 ? 205 : 206;
+                ms_byte = 199;
+                ms_bit = v_1 ? 5 : 6;
+            }
+            else {
+                ls_byte = (v_1 ? 204 : 205) + (m * 2);
+                ms_byte = 207;
+                ms_bit = ((m - 2) * 2) + (v_1 ? 0 : 1);
+            }
+            break;
+        case 4:
+            if (m == 1 || (m == 2 && v_1)) {
+                ls_byte = m == 2 ? 230 : v_1 ? 228 : 229;
+                ms_byte = 223;
+                ms_bit = m == 2 ? 6 : v_1 ? 4 : 5;
+            }
+            else {
+                ls_byte = (v_1 ? 227 : 228) + (m * 2);
+                ms_byte = 231;
+                ms_bit = ((m - 2) * 2) - (v_1 ? 1 : 0);
+            }
+            break;
+        case 5: 
+            if (m < 3) {
+                ls_byte = (v_1 ? 249 : 250) + (m * 2);
+                ms_byte = 247;
+                ms_bit = (m * 2) + (v_1 ? 1 : 2);
+            }
+            else {
+                ls_byte = (v_1 ? 250 : 251) + (m * 2);
+                ms_byte = 255;
+                ms_bit = ((m - 3) * 2) + (v_1 ? 0 : 1);
+            }
+            break;
+        case 6:
+            if (m == 4 || (m == 3 && !v_1)) {
+                ls_byte = m == 3 ? 280 : v_1 ? 281 : 282;
+                ms_byte = 279;
+                ms_bit = m == 3 ? 0 : v_1 ? 1 : 2;
+            }
+            else {
+                ls_byte = (v_1 ? 272 : 273) + (m * 2);
+                ms_byte = 271;
+                ms_bit = (m * 2) + (v_1 ? 0 : 1);
+            }
+            break;
+        case 7:
+            if (m == 4) {
+                ls_byte = v_1 ? 304 : 305;
+                ms_byte = 303;
+                ms_bit = v_1 ? 0 : 1;
+            }
+            else {
+                ls_byte = (v_1 ? 295 : 296) + (m * 2);
+                ms_byte = 295;
+                ms_bit = ((m - 1) * 2) + (v_1 ? 1 : 2);
+            }
+            break;
+            //case 8: ls_byte = 314 + n; break;
+        //case 9: ls_byte = 337 + n; break;
+        //case 10: ls_byte = 360 + n; break;
+        //case 11: ls_byte = 383 + n; break;
+        //case 12: ls_byte = n == 1 ? 406 : 406 + n; break;
+        //case 13: ls_byte = n < 3 ? 428 + n : 429 + n; break;
+        //case 14: ls_byte = n < 4 ? 451 + n : 456; break;
+        //case 15: ls_byte = 474 + n; break;
+        //case 16: ls_byte = 497 + n; break;
+        default: return {};
+        }
+        String b{ "byte_" + (String)ls_byte + "__bit_" };
+        StringArray a{};
+        for (int i = 0; i < 7; ++i)
+            a.add(b + (String)i);
+        a.add("byte_" + (String)ms_byte + "__bit_" + (String)ms_bit);
+        return a;
+    }
+    return {};
+}
+
+const StringArray Bit_Locations_For::seq_step_note_gate(const int s, const int n) {
+    if (s > 0 && s < 17 && n > 0 && n < 5) {
+        int byte = 0;
+        switch (s) {
+        case 1: byte = 154 + n; break;
+        case 2: byte = 177 + n; break;
+        case 3: byte = 200 + n; break;
+        case 4: byte = 223 + n; break;
+        case 5: byte = n == 1 ? 246 : 246 + n; break;
+        case 6: byte = byte = n < 3 ? 268 + n : 269 + n; break;
+        case 7: byte = n < 4 ? 291 + n : 296; break;
+        case 8: byte = 314 + n; break;
+        case 9: byte = 337 + n; break;
+        case 10: byte = 360 + n; break;
+        case 11: byte = 383 + n; break;
+        case 12: byte = n == 1 ? 406 : 406 + n; break;
+        case 13: byte = n < 3 ? 428 + n : 429 + n; break;
+        case 14: byte = n < 4 ? 451 + n : 456; break;
+        case 15: byte = 474 + n; break;
+        case 16: byte = 497 + n; break;
+        default: return {};
+        }
+        String b{ "byte_" + (String)byte + "__bit_" };
+        StringArray a{};
+        for (int i = 0; i < 7; ++i)
+            a.add(b + (String)i);
+        return a;
+    }
+    return {};
+}
+
+const StringArray Bit_Locations_For::seq_step_note_on(const int s, const int n) {
+    if (s > 0 && s < 17 && n > 0 && n < 5) {
+        int byte = 0;
+        int bit = 0;
+        switch (s) {
+        case 1: byte = 151; bit = n + 2; break;
+        case 2: byte = 175; bit = n + 1; break;
+        case 3: byte = 199; bit = n; break;
+        case 4: byte = 223; bit = n - 1; break;
+        case 5: byte = n == 1 ? 239 : 247; bit = n == 1 ? 6 : n - 2; break;
+        case 6: byte = n < 3 ? 263 : 271; bit = n < 3 ? n + 4 : n - 3; break;
+        case 7: byte = n < 4 ? 287 : 295; bit = n < 4 ? n + 3 : 0; break;
+        case 8: byte = 311; bit = n + 2; break;
+        case 9: byte = 335; bit = n + 1; break;
+        case 10: byte = 359; bit = n; break;
+        case 11: byte = 383; bit = n - 1; break;
+        case 12: byte = n == 1 ? 399 : 407; bit = n == 1 ? 6 : n - 2; break;
+        case 13: byte = n < 3 ? 423 : 431; bit = n < 3 ? n + 4 : n - 3; break;
+        case 14: byte = n < 4 ? 447 : 455; bit = n < 4 ? n + 3 : 0; break;
+        case 15: byte = 471; bit = n + 2; break;
+        case 16: byte = 495; bit = n + 1; break;
+        default: return {};
+        }
+        return { "byte_" + (String)byte + "__bit_" + (String)bit };
+    }
+    return {};
+}
+
+const StringArray Bit_Locations_For::seq_step_note_pitch(const int s, const int n) {
     if (s > 0 && s < 17 && n > 0 && n < 5) {
         int byte = 0;
         switch (s) {
@@ -475,7 +646,7 @@ const StringArray BUILD::Bit_Locations_For::seq_step_note_pitch(const int s, con
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_step_note_velo(const int s, const int n) {
+const StringArray Bit_Locations_For::seq_step_note_velo(const int s, const int n) {
     if (s > 0 && s < 17 && n > 0 && n < 5) {
         int byte = 0;
         switch (s) {
@@ -506,7 +677,7 @@ const StringArray BUILD::Bit_Locations_For::seq_step_note_velo(const int s, cons
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_step_on(const int s) {
+const StringArray Bit_Locations_For::seq_step_on(const int s) {
     if (s > 0 && s < 17) {
         String l{ "byte_*__bit_#" };
         if (s % 8 == 0) {
@@ -521,7 +692,7 @@ const StringArray BUILD::Bit_Locations_For::seq_step_on(const int s) {
     return {};
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_swing() {
+const StringArray Bit_Locations_For::seq_swing() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_118__bit_" + (String)i);
@@ -529,7 +700,7 @@ const StringArray BUILD::Bit_Locations_For::seq_swing() {
     return a;
 }
 
-const StringArray BUILD::Bit_Locations_For::seq_tempo() {
+const StringArray Bit_Locations_For::seq_tempo() {
     StringArray a{};
     for (int i = 0; i < 7; ++i)
         a.add("byte_118__bit_" + (String)i);

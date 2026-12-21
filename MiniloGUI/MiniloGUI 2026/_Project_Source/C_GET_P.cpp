@@ -34,9 +34,15 @@ const StringArray GET::bit_locations_for_seq_step_param(const String& id) {
 		auto m = id.fromFirstOccurrenceOf("mslot_", false, false).getIntValue();
 		if (id.contains("_on"))
 			return Bit_Locations_For::seq_step_mslot_on(s, m);
+		if (id.contains("_val"))
+			return Bit_Locations_For::seq_step_mslot_val(s, m, id.endsWith("_1"));
 	}
 	if (id.contains("note_")) {
 		auto n = id.fromFirstOccurrenceOf("note_", false, false).getIntValue();
+		if (id.contains("_on"))
+			return Bit_Locations_For::seq_step_note_on(s, n);
+		if (id.contains("_gate"))
+			return Bit_Locations_For::seq_step_note_gate(s, n);
 		if (id.contains("_pitch"))
 			return Bit_Locations_For::seq_step_note_pitch(s, n);
 		if (id.contains("_velo"))
