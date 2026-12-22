@@ -452,7 +452,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
         int ms_byte = 0;
         int ms_bit = 0;
         switch (s) {
-        case 1: 
+        case 1: case 8: case 15:
             if (m == 4 && !v_1) {
                 ls_byte = 168;
                 ms_byte = 167;
@@ -463,7 +463,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 1) * 2) + (v_1 ? 0 : 1);
             }
             break;
-        case 2:
+        case 2: case 9: case 16:
             if (m == 1 && v_1) {
                 ls_byte = 182;
                 ms_byte = 175;
@@ -475,7 +475,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 1) * 2) - (v_1 ? 1 : 0);
             }
             break;
-        case 3:
+        case 3: case 10:
             if (m == 1) {
                 ls_byte = v_1 ? 205 : 206;
                 ms_byte = 199;
@@ -487,7 +487,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 2) * 2) + (v_1 ? 0 : 1);
             }
             break;
-        case 4:
+        case 4: case 11:
             if (m == 1 || (m == 2 && v_1)) {
                 ls_byte = m == 2 ? 230 : v_1 ? 228 : 229;
                 ms_byte = 223;
@@ -499,7 +499,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 2) * 2) - (v_1 ? 1 : 0);
             }
             break;
-        case 5: 
+        case 5: case 12:
             if (m < 3) {
                 ls_byte = (v_1 ? 249 : 250) + (m * 2);
                 ms_byte = 247;
@@ -511,7 +511,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 3) * 2) + (v_1 ? 0 : 1);
             }
             break;
-        case 6:
+        case 6: case 13:
             if (m == 4 || (m == 3 && !v_1)) {
                 ls_byte = m == 3 ? 280 : v_1 ? 281 : 282;
                 ms_byte = 279;
@@ -523,7 +523,7 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = (m * 2) + (v_1 ? 0 : 1);
             }
             break;
-        case 7:
+        case 7: case 14:
             if (m == 4) {
                 ls_byte = v_1 ? 304 : 305;
                 ms_byte = 303;
@@ -535,17 +535,11 @@ const StringArray Bit_Locations_For::seq_step_mslot_val(const int s, const int m
                 ms_bit = ((m - 1) * 2) + (v_1 ? 1 : 2);
             }
             break;
-            //case 8: ls_byte = 314 + n; break;
-        //case 9: ls_byte = 337 + n; break;
-        //case 10: ls_byte = 360 + n; break;
-        //case 11: ls_byte = 383 + n; break;
-        //case 12: ls_byte = n == 1 ? 406 : 406 + n; break;
-        //case 13: ls_byte = n < 3 ? 428 + n : 429 + n; break;
-        //case 14: ls_byte = n < 4 ? 451 + n : 456; break;
-        //case 15: ls_byte = 474 + n; break;
-        //case 16: ls_byte = 497 + n; break;
         default: return {};
         }
+        auto offset = s > 7 && s < 15 ? 160 : s > 14 ? 320 : 0;
+        ls_byte += offset;
+        ms_byte += offset;
         String b{ "byte_" + (String)ls_byte + "__bit_" };
         StringArray a{};
         for (int i = 0; i < 7; ++i)
