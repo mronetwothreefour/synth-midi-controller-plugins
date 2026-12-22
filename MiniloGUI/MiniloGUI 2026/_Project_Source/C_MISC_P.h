@@ -29,6 +29,10 @@ namespace MISC
 		txt_editor_traits_flex_sli_bend_neg{ allowed_chars_u_int, 2, Tip_For::avp_flex_sli_bend() },
 		txt_editor_traits_flex_sli_bend_pos{ allowed_chars_u_int, 2, Tip_For::avp_flex_sli_bend(true) },
 		txt_editor_traits_osc_pitch_fine{ allowed_chars_s_int, 5, Tip_For::txt_editor_s_int(1200) },
+		txt_editor_traits_seq_step_mslot_val{ allowed_chars_u_int, 3, Tip_For::txt_editor_u_int(255) },
+		txt_editor_traits_seq_step_note_gate{ allowed_chars_u_int, 3, Tip_For::txt_editor_u_int(100) },
+		txt_editor_traits_seq_step_note_pitch{ allowed_chars_pitch, 4, Tip_For::txt_editor_pitch(61, 0, 127) },
+		txt_editor_traits_seq_step_note_velo{ allowed_chars_u_int, 3, Tip_For::txt_editor_u_int(127) },
 		txt_editor_traits_u_10_bit{ allowed_chars_u_int, 4, Tip_For::txt_editor_u_int(1023) };
 
 }

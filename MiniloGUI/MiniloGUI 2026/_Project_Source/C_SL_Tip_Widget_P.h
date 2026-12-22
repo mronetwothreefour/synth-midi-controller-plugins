@@ -103,18 +103,23 @@ Range: 0 to 1023.)";
 Type in a new intensity.
 Range: -100 to 100.)";
 
-	constexpr auto knob_txt_edit_osc_2_pitch_eg_int_tip = u8R"(
-Type in a new setting.
-Range: -4800 to 4800.)";
-
-	constexpr auto knob_txt_edit_osc_pitch_fine_tip = u8R"(
-Type in a new setting.
-Range: -1200 to 1200.)";
-
 	constexpr auto knob_txt_edit_scale_key_tip = u8R"(
 Type in either a pitch name and octave number
 (e.g. ‘C#1’) or a MIDI note number (e.g. ‘13’).
 Range: C0 (0) to C2 (24).)";
+
+	constexpr auto knob_txt_edit_seq_length = u8R"(
+Type in a new length.
+Range: 1 to 16.)";
+
+	constexpr auto knob_txt_edit_seq_resolution = u8R"(
+Select a new resolution.
+Options: (0) 1/16,  (1) 1/8,  
+(2) 1/4,  (3) 1/2,  (4) 1/1.)";
+
+	constexpr auto knob_txt_edit_seq_tempo = u8R"(
+Type in a new length.
+Range: 10.0 to 300.0.)";
 
 	constexpr auto knob_txt_edit_transpose_tip = u8R"(
 Type in a new setting.
