@@ -225,6 +225,10 @@
             file="_Project_Source/G_LAYER_Buttons_Main_P.cpp"/>
       <FILE id="YwbvRb" name="G_LAYER_Buttons_Main_P.h" compile="0" resource="0"
             file="_Project_Source/G_LAYER_Buttons_Main_P.h"/>
+      <FILE id="RtgvIM" name="G_LAYER_Buttons_Seq_P.cpp" compile="1" resource="0"
+            file="_Project_Source/G_LAYER_Buttons_Seq_P.cpp"/>
+      <FILE id="KakOp5" name="G_LAYER_Buttons_Seq_P.h" compile="0" resource="0"
+            file="_Project_Source/G_LAYER_Buttons_Seq_P.h"/>
       <FILE id="P1nRyO" name="G_LAYER_Ctrls_Aux_Voice_P.cpp" compile="1"
             resource="0" file="_Project_Source/G_LAYER_Ctrls_Aux_Voice_P.cpp"/>
       <FILE id="OhObuf" name="G_LAYER_Ctrls_Aux_Voice_P.h" compile="0" resource="0"

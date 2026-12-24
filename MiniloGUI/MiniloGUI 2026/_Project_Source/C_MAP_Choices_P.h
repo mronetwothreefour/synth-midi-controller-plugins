@@ -3,6 +3,7 @@
 #include <JuceHeader.h>
 
 #include "C_ID_Main_P.h"
+#include "C_ID_Seq_P.h"
 #include "D_BUILD_Choices_For_P.h"
 
 using namespace BUILD;
@@ -76,7 +77,13 @@ namespace MAP
 		{ ID::exp_delay_feedback, Choices_For::unsigned_int(1023) },
 		{ ID::exp_delay_routing, Choices_For::exp_delay_routing() },
 		//voice mode depth
-		{ ID::exp_voice_mode_depth, Choices_For::exp_voice_mode_depth() }
+		{ ID::exp_voice_mode_depth, Choices_For::exp_voice_mode_depth() },
+
+		{ ID::seq_tempo, Choices_For::seq_tempo() },
+		{ ID::seq_swing, Choices_For::seq_swing() },
+		{ ID::seq_length, Choices_For::seq_length() },
+		{ ID::seq_resolution, Choices_For::seq_resolution() },
+		{ ID::seq_default_gate, Choices_For::seq_default_gate() },
 	};
 
 }

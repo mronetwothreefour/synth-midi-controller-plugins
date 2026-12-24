@@ -189,6 +189,7 @@
     <ClCompile Include="..\..\_Project_Source\G_DRAW_Paths_Main_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\G_DRAW_Paths_Widgets_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\G_LAYER_Buttons_Main_P.cpp"/>
+    <ClCompile Include="..\..\_Project_Source\G_LAYER_Buttons_Seq_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\G_LAYER_Ctrls_Aux_Voice_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\G_LAYER_Ctrls_Exp_P.cpp"/>
     <ClCompile Include="..\..\_Project_Source\G_LAYER_Envelopes_P.cpp"/>
@@ -4178,6 +4179,7 @@
     <ClInclude Include="..\..\_Project_Source\G_DRAW_Paths_Main_P.h"/>
     <ClInclude Include="..\..\_Project_Source\G_DRAW_Paths_Widgets_P.h"/>
     <ClInclude Include="..\..\_Project_Source\G_LAYER_Buttons_Main_P.h"/>
+    <ClInclude Include="..\..\_Project_Source\G_LAYER_Buttons_Seq_P.h"/>
     <ClInclude Include="..\..\_Project_Source\G_LAYER_Ctrls_Aux_Voice_P.h"/>
     <ClInclude Include="..\..\_Project_Source\G_LAYER_Ctrls_Exp_P.h"/>
     <ClInclude Include="..\..\_Project_Source\G_LAYER_Envelopes_P.h"/>

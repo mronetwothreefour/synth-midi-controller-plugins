@@ -635,3 +635,57 @@ String Choices_For::exp_choice_voice_mode_7_sidechain(const int c, const bool cu
     name += (String)c;
     return name;
 }
+
+const StringArray Choices_For::seq_default_gate() {
+    StringArray list;
+    for (int i = 0; i < 3; ++i)
+        list.add((String)i + "%");
+    auto n = 4;
+    for (int i = 3; i < 21; ++i) {
+        list.add((String)n + "%");
+        n += (i % 5 == 0 || i % 5 == 2) ? 2 : 1;
+    }
+    for (int i = 21; i < 39; ++i) {
+        list.add((String)n + "%");
+        n += (i % 5 == 0 || i % 5 == 3) ? 2 : 1;
+    }
+    for (int i = 39; i < 57; ++i) {
+        list.add((String)n + "%");
+        n += (i % 5 == 1 || i % 5 == 3) ? 2 : 1;
+    }
+    for (int i = 57; i < 73; ++i) {
+        list.add((String)n + "%");
+        n += (i % 5 == 1 || i % 5 == 4) ? 2 : 1;
+    }
+    return list;
+}
+
+const StringArray Choices_For::seq_length() {
+    StringArray list;
+    for (int i = 1; i < 17; ++i)
+        list.add((String)i);
+    return list;
+}
+
+const StringArray Choices_For::seq_resolution() {
+    return { "1/16", "1/8", "1/4", "1/2", "1/1" };
+}
+
+const StringArray Choices_For::seq_swing() {
+    StringArray list;
+    for (auto i = -75; i < 76; ++i) {
+        if (i == 0) {
+            list.add("0%__no swing");
+            continue;
+        }
+        list.add((i > 0 ? "+" : "") + (String)i + "%");
+    }
+    return list;
+}
+
+const StringArray Choices_For::seq_tempo() {
+    StringArray list;
+    for (auto i = 10.0f; i < 300.1f; i += 0.1f)
+        list.add((String)i);
+    return list;
+}

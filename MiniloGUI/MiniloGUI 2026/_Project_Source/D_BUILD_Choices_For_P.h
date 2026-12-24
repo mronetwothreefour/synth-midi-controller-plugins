@@ -38,6 +38,12 @@ namespace BUILD
 	private: static String exp_choice_voice_mode_5_delay(const int choice_num, const bool curt = false);
 	private: static String exp_choice_voice_mode_6_arp(const int choice_num, const bool curt = false);
 	private: static String exp_choice_voice_mode_7_sidechain(const int choice_num, const bool curt = false);
+
+	public: static const StringArray seq_default_gate();
+	public: static const StringArray seq_length();
+	public: static const StringArray seq_resolution();
+	public: static const StringArray seq_swing();
+	public: static const StringArray seq_tempo();
 	};
 
 }

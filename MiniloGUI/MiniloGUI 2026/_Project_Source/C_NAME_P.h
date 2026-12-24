@@ -7,6 +7,11 @@ namespace NAME
 
 	constexpr auto btn_main_microtune = "btn_main_microtune";
 	constexpr auto btn_main_seq = "btn_main_seq";
+	constexpr auto btn_seq_close = "btn_seq_close";
+	constexpr auto btn_seq_pull = "btn_seq_pull";
+	constexpr auto btn_seq_push = "btn_seq_push";
+	constexpr auto btn_seq_redo = "btn_seq_redo";
+	constexpr auto btn_seq_undo = "btn_seq_undo";
 
 	constexpr auto ctr_btn_vmode = "ctr_btn_vmode";
 

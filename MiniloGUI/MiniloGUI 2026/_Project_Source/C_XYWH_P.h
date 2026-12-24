@@ -14,12 +14,12 @@ namespace XYWH
 	constexpr auto btn_main_5_x = btn_main_4_x + btn_main_x_spacing;
 	constexpr auto btn_main_6_x = btn_main_5_x + btn_main_x_spacing;
 	constexpr auto btn_main_7_x = btn_main_6_x + btn_main_x_spacing;
-	constexpr auto btn_main_small_h = 16;
-	constexpr auto btn_main_small_w = 34;
+	constexpr auto btn_small_h = 16;
+	constexpr auto btn_small_w = 34;
 	constexpr auto btn_main_small_y = 252;
 	constexpr auto btn_main_vmode_dim_h = 28;
 	constexpr auto btn_main_vmode_h = 98;
-	constexpr auto btn_main_vmode_w = btn_main_small_w;
+	constexpr auto btn_main_vmode_w = btn_small_w;
 	constexpr auto btn_main_vmode_y = 307;
 
 	constexpr auto cbox_h = 16;
@@ -47,6 +47,19 @@ namespace XYWH
 	constexpr auto led_vmode_y = 62;
 
 	constexpr auto mix_knb_cx = 318;
+
+	constexpr auto seq_btn_close_cx = 60;
+	constexpr auto seq_btn_close_cy = 295;
+	constexpr auto seq_btn_col_1_cx = 41;
+	constexpr auto seq_btn_col_2_cx = 79;
+	constexpr auto seq_btn_row_1_cy = 209;
+	constexpr auto seq_btn_row_2_cy = 252;
+	constexpr auto seq_knb_gate_cx = 60;
+	constexpr auto seq_knb_gate_cy = 147;
+	constexpr auto seq_knb_lft_col_1_cx = 31;
+	constexpr auto seq_knb_lft_col_2_cx = 89;
+	constexpr auto seq_knb_lft_row_1_cy = 27;
+	constexpr auto seq_knb_lft_row_2_cy = 87;
 
 	constexpr auto switch_h = 52;
 	constexpr auto switch_lpf_type_h = 80;

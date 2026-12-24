@@ -81,14 +81,25 @@ namespace MAP
 		{ ID::exp_delay_routing, { false, 1008, 77, 50, switch_h } },
 		{ ID::exp_voice_mode_depth, { true, 1112, ctr_row_2_cy, knob_diam, knob_diam } },
 
-		{ NAME::btn_main_global, { false, btn_main_4_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_microtune, { false, btn_main_7_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_pgm_bank, { false, btn_main_6_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_pull, { false, btn_main_1_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_push, { false, btn_main_0_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_redo, { false, btn_main_3_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_seq, { false, btn_main_5_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
-		{ NAME::btn_main_undo, { false, btn_main_2_x, btn_main_small_y, btn_main_small_w, btn_main_small_h } },
+		{ ID::seq_tempo, { true, seq_knb_lft_col_1_cx, seq_knb_lft_row_1_cy, knob_diam, knob_diam } },
+		{ ID::seq_swing, { true, seq_knb_lft_col_2_cx, seq_knb_lft_row_1_cy, knob_diam, knob_diam } },
+		{ ID::seq_length, { true, seq_knb_lft_col_1_cx, seq_knb_lft_row_2_cy, knob_diam, knob_diam } },
+		{ ID::seq_resolution, { true, seq_knb_lft_col_2_cx, seq_knb_lft_row_2_cy, knob_diam, knob_diam } },
+		{ ID::seq_default_gate, { true, seq_knb_gate_cx, seq_knb_gate_cy, knob_diam, knob_diam } },
+
+		{ NAME::btn_main_global, { false, btn_main_4_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_microtune, { false, btn_main_7_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_pgm_bank, { false, btn_main_6_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_pull, { false, btn_main_1_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_push, { false, btn_main_0_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_redo, { false, btn_main_3_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_seq, { false, btn_main_5_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_main_undo, { false, btn_main_2_x, btn_main_small_y, btn_small_w, btn_small_h } },
+		{ NAME::btn_seq_close, { true, seq_btn_close_cx, seq_btn_close_cy, btn_small_w, btn_small_h } },
+		{ NAME::btn_seq_pull, { true, seq_btn_col_2_cx, seq_btn_row_1_cy, btn_small_w, btn_small_h } },
+		{ NAME::btn_seq_push, { true, seq_btn_col_1_cx, seq_btn_row_1_cy, btn_small_w, btn_small_h } },
+		{ NAME::btn_seq_redo, { true, seq_btn_col_2_cx, seq_btn_row_2_cy, btn_small_w, btn_small_h } },
+		{ NAME::btn_seq_undo, { true, seq_btn_col_1_cx, seq_btn_row_2_cy, btn_small_w, btn_small_h } },
 	};
 
 }
