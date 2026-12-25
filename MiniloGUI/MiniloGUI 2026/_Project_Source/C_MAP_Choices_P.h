@@ -84,6 +84,18 @@ namespace MAP
 		{ ID::seq_length, Choices_For::seq_length() },
 		{ ID::seq_resolution, Choices_For::seq_resolution() },
 		{ ID::seq_default_gate, Choices_For::seq_default_gate() },
+		{ ID::seq_mslot_1_on, Choices_For::off_on() },
+		{ ID::seq_mslot_1_target, Choices_For::seq_mslot_target() },
+		{ ID::seq_mslot_1_smoothed, Choices_For::off_on() },
+		{ ID::seq_mslot_2_on, Choices_For::off_on() },
+		{ ID::seq_mslot_2_target, Choices_For::seq_mslot_target() },
+		{ ID::seq_mslot_2_smoothed, Choices_For::off_on() },
+		{ ID::seq_mslot_3_on, Choices_For::off_on() },
+		{ ID::seq_mslot_3_target, Choices_For::seq_mslot_target() },
+		{ ID::seq_mslot_3_smoothed, Choices_For::off_on() },
+		{ ID::seq_mslot_4_on, Choices_For::off_on() },
+		{ ID::seq_mslot_4_target, Choices_For::seq_mslot_target() },
+		{ ID::seq_mslot_4_smoothed, Choices_For::off_on() },
 	};
 
 }

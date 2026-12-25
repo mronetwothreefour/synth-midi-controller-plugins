@@ -667,6 +667,53 @@ const StringArray Choices_For::seq_length() {
     return list;
 }
 
+const StringArray BUILD::Choices_For::seq_mslot_target() {
+    return {
+        "none",
+        "osc 1 pitch__oscillator 1 pitch",
+        "osc 1 shape__oscillator 1 shape",
+        "osc 1 octave__oscillator 1 octave",
+        "osc 1 wave__oscillator 1 wave",
+        "osc 2 pitch__oscillator 2 pitch",
+        "osc 2 shape__oscillator 2 shape",
+        "osc 2 octave__oscillator 2 octave",
+        "osc 2 wave__oscillator 2 wave",
+        "osc 2 x-mod depth__oscillator 2 cross-modulation depth",
+        "osc 2 pitch EG int__oscillator 2 pitch EG intensity",
+        "hard osc sync__hard oscillator sync",
+        "osc 2 ring mod__oscillator 2 ring modulation",
+        "osc 1 level__oscillator 1 level",
+        "osc 2 level__oscillator 2 level",
+        "noise level",
+        "LPF cutoff__LPF cutoff frequency",
+        "LPF resonance",
+        "LPF EG intensity",
+        "LPF velocity track__LPF velocity tracking",
+        "LPF keyboard track__LPF keyboard tracking",
+        "LPF type",
+        "VCA EG attack",
+        "VCA EG decay",
+        "VCA EG sustain",
+        "VCA EG release",
+        "EG attack",
+        "EG decay",
+        "EG sustain",
+        "EG release",
+        "LFO rate",
+        "LFO intensity",
+        "LFO target",
+        "LFO EG mod__LFO modulation by EG",
+        "LFO waveform",
+        "delay out routing__delay output routing",
+        "delay HPF cutoff__delay HPF cutoff frequency",
+        "delay time",
+        "delay feedback",
+        "pitch bend",
+        "gate time",
+        "voice mode depth"
+    };
+}
+
 const StringArray Choices_For::seq_resolution() {
     return { "1/16", "1/8", "1/4", "1/2", "1/1" };
 }

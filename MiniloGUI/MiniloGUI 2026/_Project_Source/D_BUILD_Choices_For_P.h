@@ -41,6 +41,7 @@ namespace BUILD
 
 	public: static const StringArray seq_default_gate();
 	public: static const StringArray seq_length();
+	public: static const StringArray seq_mslot_target();
 	public: static const StringArray seq_resolution();
 	public: static const StringArray seq_swing();
 	public: static const StringArray seq_tempo();
