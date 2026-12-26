@@ -214,13 +214,13 @@ namespace MAP
 	};
 
 	static const unordered_map<string, tuple<bool, int, int>> init_red_toggle_pos{
-		{ NAME::ctrl_tgl_arpeg, { true, 10, 7 } },
-		{ NAME::ctrl_tgl_env_3, { true, 18, 7 } },
-		{ NAME::ctrl_tgl_lfo, { true, 14, 7 } },
-		{ NAME::ctrl_tgl_lpf, { true, 18, 7 } },
-		{ NAME::ctrl_tgl_osc_trk, { true, 17, 7 } },
-		{ NAME::ctrl_tgl_osc_sync, { false, 66, 0 } },
-		{ NAME::ctrl_tgl_seq, { false, 0, 0 } },
+		{ NAME::ctr_tgl_arpeg, { true, 10, 7 } },
+		{ NAME::ctr_tgl_env_3, { true, 18, 7 } },
+		{ NAME::ctr_tgl_lfo, { true, 14, 7 } },
+		{ NAME::ctr_tgl_lpf, { true, 18, 7 } },
+		{ NAME::ctr_tgl_osc_trk, { true, 17, 7 } },
+		{ NAME::ctr_tgl_osc_sync, { false, 66, 0 } },
+		{ NAME::ctr_tgl_seq, { false, 0, 0 } },
 	};
 
 }
