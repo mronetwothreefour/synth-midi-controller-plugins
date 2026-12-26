@@ -83,7 +83,7 @@ namespace MAP
 		{ ID::seq_swing, Choices_For::seq_swing() },
 		{ ID::seq_length, Choices_For::seq_length() },
 		{ ID::seq_resolution, Choices_For::seq_resolution() },
-		{ ID::seq_default_gate, Choices_For::seq_default_gate() },
+		{ ID::seq_default_gate, Choices_For::seq_gate() },
 		{ ID::seq_mslot_1_on, Choices_For::off_on() },
 		{ ID::seq_mslot_1_target, Choices_For::seq_mslot_target() },
 		{ ID::seq_mslot_1_smoothed, Choices_For::off_on() },
@@ -96,6 +96,11 @@ namespace MAP
 		{ ID::seq_mslot_4_on, Choices_For::off_on() },
 		{ ID::seq_mslot_4_target, Choices_For::seq_mslot_target() },
 		{ ID::seq_mslot_4_smoothed, Choices_For::off_on() },
+		{ ID::seq_step_1_on, Choices_For::off_on() },
+		{ ID::seq_step_1_note_1_on, Choices_For::off_on() },
+		{ ID::seq_step_1_note_1_pitch, Choices_For::osc_pitch(127) },
+		{ ID::seq_step_1_note_1_velo, Choices_For::unsigned_int(127) },
+		{ ID::seq_step_1_note_1_gate, Choices_For::seq_gate() },
 	};
 
 }

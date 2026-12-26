@@ -147,6 +147,20 @@ void Seq_Params::set_step_note_pitch(const int s, const int n, const int p) {
 	}
 }
 
+const bool TREE::Seq_Params::step_note_tied(const int s, const int n) {
+	if (s > 0 && s < 17 && n > 0 && n < 5)
+		return (bool)tree["seq_step_" + (String)s + "_note_" + (String)n + "_tied"];
+	return false;
+}
+
+void TREE::Seq_Params::set_step_note_tied(const int s, const int n, const bool should_be_tied) {
+	if (s > 0 && s < 17 && n > 0 && n < 5) {
+		u_m->beginNewTransaction();
+		auto id = "seq_step_" + (String)s + "_note_" + (String)n + "_tied";
+		tree.setProperty(id, should_be_tied, u_m);
+	}
+}
+
 const int Seq_Params::step_note_velo(const int s, const int n) {
 	if (s > 0 && s < 17 && n > 0 && n < 5)
 		return (int)tree["seq_step_" + (String)s + "_note_" + (String)n + "_velo"];

@@ -636,7 +636,7 @@ String Choices_For::exp_choice_voice_mode_7_sidechain(const int c, const bool cu
     return name;
 }
 
-const StringArray Choices_For::seq_default_gate() {
+const StringArray Choices_For::seq_gate() {
     StringArray list;
     for (int i = 0; i < 3; ++i)
         list.add((String)i + "%");

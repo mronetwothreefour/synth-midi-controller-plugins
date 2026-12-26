@@ -18,6 +18,12 @@ namespace NAME
 	constexpr auto ctr_sli_sw_key_octv = "ctr_sli_sw_key_octv";
 	constexpr auto ctr_sli_sw_lpf = "ctr_sli_sw_lpf";
 	constexpr auto ctr_sli_sw_osc_octv = "ctr_sli_sw_osc_octv";
+
+	constexpr auto ctr_tgl_mslot = "ctr_tgl_mslot";
+	constexpr auto ctr_tgl_mslot_smooth = "ctr_tgl_mslot_smooth";
+	constexpr auto ctr_tgl_step = "ctr_tgl_step";
+	constexpr auto ctr_tgl_step_note_tie = "ctr_tgl_step_note_tie";
+
 	constexpr auto ctr_voice_mode = "ctr_voice_mode";
 
 	constexpr auto state_avp_tree = "state_avp_tree";
