@@ -20,6 +20,10 @@ const Font Font_For::knob_txt_edit(const float scale_factor) {
 	return Font{ RES::bold }.withPointHeight(11.0f * scale_factor);
 }
 
+const Font BUILD::Font_For::label_pgm_name(const float scale_factor) {
+	return Font{ RES::bold }.withPointHeight(14.0f * scale_factor);
+}
+
 const Font Font_For::pulse_w_txt(const float scale_factor) {
 	return Font{ RES::bold }.withPointHeight(9.0f * scale_factor);
 }
