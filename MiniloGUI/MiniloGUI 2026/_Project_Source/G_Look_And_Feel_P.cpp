@@ -45,7 +45,7 @@ PopupMenu::Options Look_And_Feel::getOptionsForComboBoxPopupMenu(ComboBox& cbox,
 	auto param_id = cbox.getComponentID().toStdString();
 	auto selected_item = cbox.getSelectedItemIndex();
 	auto selected_item_pos = cbox.getScreenBounds();
-	auto item_h = roundToInt(XYWH::cbox_item_h * scale_f);
+	auto item_h = roundToInt(XYWH::cbx_itm_h * scale_f);
 	auto min_w = cbox.getWidth();
 	auto menu_above = GET::menu_above_for(param_id);
 	auto offset_x = 0;

@@ -22,8 +22,8 @@ namespace XYWH
 	constexpr auto btn_main_vmode_w = btn_small_w;
 	constexpr auto btn_main_vmode_y = 307;
 
-	constexpr auto cbox_h = 16;
-	constexpr auto cbox_item_h = cbox_h - 2;
+	constexpr auto cbx_h = 16;
+	constexpr auto cbx_itm_h = cbx_h - 2;
 	constexpr auto ctr_row_h = 94;
 	constexpr auto ctr_row_1_cy = 103;
 	constexpr auto ctr_row_2_cy = ctr_row_1_cy + ctr_row_h;
@@ -54,6 +54,7 @@ namespace XYWH
 	constexpr auto seq_btn_col_2_cx = 79;
 	constexpr auto seq_btn_row_1_cy = 209;
 	constexpr auto seq_btn_row_2_cy = 252;
+
 	constexpr auto seq_knb_gate_cx = 60;
 	constexpr auto seq_knb_gate_cy = 147;
 	constexpr auto seq_knb_lft_col_1_cx = 31;
@@ -61,9 +62,29 @@ namespace XYWH
 	constexpr auto seq_knb_lft_row_1_cy = 27;
 	constexpr auto seq_knb_lft_row_2_cy = 87;
 
+	constexpr auto seq_mslot_spacing = 52;
+	constexpr auto seq_cbx_mslot_target_cx = 60;
+	constexpr auto seq_cbx_mslot_target_w = 100;
+	constexpr auto seq_cbx_mslot_1_target_cy = 351;
+	constexpr auto seq_cbx_mslot_2_target_cy = seq_cbx_mslot_1_target_cy + seq_mslot_spacing;
+	constexpr auto seq_cbx_mslot_3_target_cy = seq_cbx_mslot_2_target_cy + seq_mslot_spacing;
+	constexpr auto seq_cbx_mslot_4_target_cy = seq_cbx_mslot_3_target_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_1_on_cy = 333;
+	constexpr auto seq_tgl_mslot_2_on_cy = seq_tgl_mslot_1_on_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_3_on_cy = seq_tgl_mslot_2_on_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_4_on_cy = seq_tgl_mslot_3_on_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_1_smooth_cy = 369;
+	constexpr auto seq_tgl_mslot_2_smooth_cy = seq_tgl_mslot_1_smooth_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_3_smooth_cy = seq_tgl_mslot_2_smooth_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_4_smooth_cy = seq_tgl_mslot_3_smooth_cy + seq_mslot_spacing;
+	constexpr auto seq_tgl_mslot_on_cx = 15;
+	constexpr auto seq_tgl_mslot_smooth_cx = 37;
+
 	constexpr auto switch_h = 52;
 	constexpr auto switch_lpf_type_h = 80;
 	constexpr auto switch_w = 34;
+
+	constexpr auto tgl_diam = 10;
 
 	static Rectangle<int> env_backdrop_init_bounds{ 834, 167, 102, 58 };
 	static Rectangle<int> lbl_pgm_name_init_bounds{ 838, 186, 94, 20 };
