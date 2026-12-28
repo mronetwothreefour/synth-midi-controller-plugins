@@ -9,6 +9,7 @@ namespace COLOR
 	constexpr auto grey_btn = 0xff2a2729;
 	constexpr auto grey_cbox_arrow = 0xffc9c9c9;
 	constexpr auto grey_knob_ptr = 0xff484848;
+	constexpr auto grey_shadows = 0x22000000;
 	constexpr auto grey_switch_tab = 0xffc9c9c9;
 	constexpr auto ground_1 = 0xffdfdfdf;
 	constexpr auto ground_2 = 0xffc4c4c4;
