@@ -98,8 +98,8 @@ namespace XYWH
 	constexpr auto seq_step_note_4_on_cy = seq_step_note_3_on_cy + seq_step_note_spacing;
 	constexpr auto seq_step_note_4_gate_tie_cy = seq_step_note_3_gate_tie_cy + seq_step_note_spacing;;
 	constexpr auto seq_step_note_4_pitch_velo_cy = seq_step_note_3_pitch_velo_cy + seq_step_note_spacing;
-	constexpr auto seq_step_mslot_1_cy = 351;
 	constexpr auto seq_step_mslot_spacing = 52;
+	constexpr auto seq_step_mslot_1_cy = 351;
 	constexpr auto seq_step_mslot_2_cy = seq_step_mslot_1_cy + seq_step_mslot_spacing;
 	constexpr auto seq_step_mslot_3_cy = seq_step_mslot_2_cy + seq_step_mslot_spacing;
 	constexpr auto seq_step_mslot_4_cy = seq_step_mslot_3_cy + seq_step_mslot_spacing;
