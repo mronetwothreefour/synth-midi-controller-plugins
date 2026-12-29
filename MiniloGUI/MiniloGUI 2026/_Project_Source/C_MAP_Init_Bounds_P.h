@@ -98,6 +98,7 @@ namespace MAP
 		{ ID::seq_mslot_4_on, { true, seq_tgl_mslot_on_cx, seq_tgl_mslot_4_on_cy, tgl_diam, tgl_diam } },
 		{ ID::seq_mslot_4_target, { true, seq_cbx_mslot_target_cx, seq_cbx_mslot_4_target_cy, seq_cbx_mslot_target_w, cbx_h } },
 		{ ID::seq_mslot_4_smoothed, { true, seq_tgl_mslot_smooth_cx, seq_tgl_mslot_4_smooth_cy, tgl_diam, tgl_diam } },
+		{ ID::seq_step_1_on, { false, seq_tgl_step_1_on_x, seq_tgl_step_on_y, seq_tgl_step_on_w, seq_tgl_step_on_h } },
 
 		{ NAME::btn_main_global, { false, btn_main_4_x, btn_main_small_y, btn_small_w, btn_small_h } },
 		{ NAME::btn_main_microtune, { false, btn_main_7_x, btn_main_small_y, btn_small_w, btn_small_h } },
