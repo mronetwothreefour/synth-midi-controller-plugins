@@ -714,6 +714,12 @@ const StringArray BUILD::Choices_For::seq_mslot_target() {
     };
 }
 
+const StringArray Choices_For::seq_note_pitch() {
+    auto list = osc_pitch(128);
+    list.set(0, "OFF");
+    return list;
+}
+
 const StringArray Choices_For::seq_resolution() {
     return { "1/16", "1/8", "1/4", "1/2", "1/1" };
 }

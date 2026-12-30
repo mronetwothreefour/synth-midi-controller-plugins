@@ -147,6 +147,8 @@
             file="_Project_Source/C_SL_Tip_Aux_Voice_P.h"/>
       <FILE id="k5HRlI" name="C_SL_Tip_Exposed_P.h" compile="0" resource="0"
             file="_Project_Source/C_SL_Tip_Exposed_P.h"/>
+      <FILE id="MBZfV4" name="C_SL_Tip_Sequencer_P.h" compile="0" resource="0"
+            file="_Project_Source/C_SL_Tip_Sequencer_P.h"/>
       <FILE id="zOyLtk" name="C_SL_Tip_Widget_P.h" compile="0" resource="0"
             file="_Project_Source/C_SL_Tip_Widget_P.h"/>
       <FILE id="f6xZd4" name="C_XYWH_P.h" compile="0" resource="0" file="_Project_Source/C_XYWH_P.h"/>
