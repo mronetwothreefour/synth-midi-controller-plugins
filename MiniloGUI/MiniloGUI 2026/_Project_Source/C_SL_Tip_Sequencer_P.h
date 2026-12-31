@@ -31,10 +31,18 @@ Range: 1 to 16.)";
 Enables or disables parameter modu-
 lation by motion slot _ for step *.)";
 	
-    constexpr auto step_mslot_val_tip = u8R"(
+    constexpr auto step_mslot_val_1_tip = u8R"(
 Sets the value that the target par-
-ameter has at the * of step _.
+ameter has at the start of step _.
 Range: 0 to 255 (mapped onto the
 target parameter's range).)";
+	
+    constexpr auto step_mslot_val_2_tip = u8R"(
+This slider only comes into play if smoothing is enabled for
+motion slot * and the target is a knob parameter. If both
+are true, the parameter will smoothly transition from the
+first value to this value across the duration of step _.
+Transitions from one step to another are not smoothed.
+Range: 0 to 255 (mapped onto the target's range).)";
 	
 }

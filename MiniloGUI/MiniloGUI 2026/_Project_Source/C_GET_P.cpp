@@ -39,8 +39,6 @@ const StringArray GET::bit_locations_for_seq_step_param(const String& id) {
 	}
 	if (id.contains("note_")) {
 		auto n = id.fromFirstOccurrenceOf("note_", false, false).getIntValue();
-		if (id.contains("_on"))
-			return Bit_Locations_For::seq_step_note_on(s, n);
 		if (id.contains("_gate"))
 			return Bit_Locations_For::seq_step_note_gate(s, n);
 		if (id.contains("_pitch"))

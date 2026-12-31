@@ -119,20 +119,6 @@ void Seq_Params::set_step_note_gate(const int s, const int n, const int g) {
 	}
 }
 
-const bool Seq_Params::step_note_on(const int s, const int n) {
-	if (s > 0 && s < 17 && n > 0 && n < 5)
-		return (bool)tree["seq_step_" + (String)s + "_note_" + (String)n + "_on"];
-	return false;
-}
-
-void Seq_Params::set_step_note_on(const int s, const int n, const bool should_be_on) {
-	if (s > 0 && s < 17 && n > 0 && n < 5) {
-		u_m->beginNewTransaction();
-		auto id = "seq_step_" + (String)s + "_note_" + (String)n + "_on";
-		tree.setProperty(id, should_be_on, u_m);
-	}
-}
-
 const int Seq_Params::step_note_pitch(const int s, const int n) {
 	if (s > 0 && s < 17 && n > 0 && n < 5)
 		return (int)tree["seq_step_" + (String)s + "_note_" + (String)n + "_pitch"];

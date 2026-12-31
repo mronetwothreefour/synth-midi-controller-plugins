@@ -41,9 +41,6 @@ namespace TREE
 	public: const int step_note_gate(const int step_num, const int note_num);
 	public: void set_step_note_gate(const int step_num, const int note_num, const int new_setting);
 
-	public: const bool step_note_on(const int step_num, const int note_num);
-	public: void set_step_note_on(const int step_num, const int note_num, const bool should_be_on);
-
 	public: const int step_note_pitch(const int step_num, const int note_num);
 	public: void set_step_note_pitch(const int step_num, const int note_num, const int new_setting);
 

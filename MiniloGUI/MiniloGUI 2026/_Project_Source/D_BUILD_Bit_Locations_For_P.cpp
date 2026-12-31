@@ -581,34 +581,6 @@ const StringArray Bit_Locations_For::seq_step_note_gate(const int s, const int n
     return {};
 }
 
-const StringArray Bit_Locations_For::seq_step_note_on(const int s, const int n) {
-    if (s > 0 && s < 17 && n > 0 && n < 5) {
-        int byte = 0;
-        int bit = 0;
-        switch (s) {
-        case 1: byte = 151; bit = n + 2; break;
-        case 2: byte = 175; bit = n + 1; break;
-        case 3: byte = 199; bit = n; break;
-        case 4: byte = 223; bit = n - 1; break;
-        case 5: byte = n == 1 ? 239 : 247; bit = n == 1 ? 6 : n - 2; break;
-        case 6: byte = n < 3 ? 263 : 271; bit = n < 3 ? n + 4 : n - 3; break;
-        case 7: byte = n < 4 ? 287 : 295; bit = n < 4 ? n + 3 : 0; break;
-        case 8: byte = 311; bit = n + 2; break;
-        case 9: byte = 335; bit = n + 1; break;
-        case 10: byte = 359; bit = n; break;
-        case 11: byte = 383; bit = n - 1; break;
-        case 12: byte = n == 1 ? 399 : 407; bit = n == 1 ? 6 : n - 2; break;
-        case 13: byte = n < 3 ? 423 : 431; bit = n < 3 ? n + 4 : n - 3; break;
-        case 14: byte = n < 4 ? 447 : 455; bit = n < 4 ? n + 3 : 0; break;
-        case 15: byte = 471; bit = n + 2; break;
-        case 16: byte = 495; bit = n + 1; break;
-        default: return {};
-        }
-        return { "byte_" + (String)byte + "__bit_" + (String)bit };
-    }
-    return {};
-}
-
 const StringArray Bit_Locations_For::seq_step_note_pitch(const int s, const int n) {
     if (s > 0 && s < 17 && n > 0 && n < 5) {
         int byte = 0;
